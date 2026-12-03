@@ -52,3 +52,27 @@ test('priority grants, renewals, named example papers and patent leads retain th
   assert.equal(Object.values(patentLeads).flat().length,9);
   for(const [id,leads] of Object.entries(patentLeads)){assert.ok(byId.has(id));for(const lead of leads){assert.ok(!works[lead.id]);assert.match(lead.url,/^https:/);}}
 });
+
+test('the original title themes partition the corpus and the reading outline retains overlapping title evidence',()=>{
+  const themes=read('epiqs-themes');
+  const ids=Object.keys(evidence.works).sort();
+  assert.equal(themes.review,evidence.reviewDate);
+  assert.deepEqual(themes.topics.map(t=>t.members.length),[372,199,125,111,105,62,62,41]);
+  assert.deepEqual([...themes.topics.flatMap(t=>t.members),...themes.ambiguous].sort(),ids);
+  const scheme=themes.schemes[0];
+  assert.equal(scheme.rows.length,19);
+  assert.equal(new Set(scheme.rows.map(r=>r.group.split(' › ')[0])).size,5);
+  const occurrences=new Map();
+  for(const row of scheme.rows){
+    assert.deepEqual(row.members.slice().sort(),Object.keys(row.hits).sort());
+    for(const id of row.members){
+      assert.ok(evidence.works[id]);assert.ok(row.hits[id].length>0);
+      occurrences.set(id,1+(occurrences.get(id)||0));
+    }
+  }
+  assert.deepEqual([...occurrences.keys(),...scheme.unmatched].sort(),ids);
+  assert.equal([...occurrences.values()].filter(n=>n>1).length,scheme.multi);
+  const example='10.1038/s41586-020-03159-7';
+  assert.deepEqual(scheme.rows.filter(r=>r.members.includes(example)).map(r=>r.label),
+    ['Strongly correlated electrons','Topological phases','Low dimensional systems and quantum transport']);
+});

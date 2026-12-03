@@ -82,7 +82,7 @@
       const rankPanel=(key,title)=>`<section class="chart-panel"><div class="chart-head"><h2>${title}</h2>${metricSwitch(key)}</div>
         <div class="rank-list" id="rank-${key}"></div></section>`;
       content.innerHTML=`<div class="intro"><div><h1>EPiQS funding</h1><p class="deck">Gordon and Betty Moore Foundation · Emergent Phenomena in Quantum Systems Initiative</p></div>
-        <a class="action" href="${esc(mapPath)}">Open funding map ↗</a></div>
+        <div class="section-actions"><a class="action" href="${esc(internal('epiqs-funding.html?view=themes#themes'))}">Research themes</a><a class="action" href="${esc(mapPath)}">Open funding map ↗</a></div></div>
         <div class="stats-strip" id="grant-stats" aria-label="Totals for matching grants"></div>
         <div id="charts"><div class="charts-heading"><div><h2>Funding overview</h2><p>Choose a year, category, recipient or evidence status to filter the grants.</p></div><a id="view-grants" href="#directory"></a></div>
         <div id="chart-filters" aria-label="Selected filters"></div>
@@ -292,7 +292,12 @@
       }
       renderPapers();
     }
-    if(!query.has('grant'))portfolio();
+    if(query.get('view')==='themes'&&!query.has('grant')){
+      document.title='Research themes · EPiQS funding | Quantum Materials Explorer';
+      const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href='institutional-atlas/themes/themes.css?v=1';document.head.append(sheet);
+      const [{renderThemes},assignments]=await Promise.all([import('./themes/view.js?v=1'),load('epiqs-themes')]);
+      renderThemes(content,assignments,evidence,internal('epiqs-funding.html'));
+    } else if(!query.has('grant'))portfolio();
     else if(byGrant.has(query.get('grant')))detail(byGrant.get(query.get('grant')));
     else content.innerHTML=`<section class="empty-state"><h1>Grant not found</h1><p>No public EPiQS record matches ${esc(query.get('grant'))}.</p><a href="${esc(directoryUrl())}">Return to the grant directory</a></section>`;
   } catch(error) {

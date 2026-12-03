@@ -82,7 +82,7 @@
       const rankPanel=(key,title)=>`<section class="chart-panel"><div class="chart-head"><h2>${title}</h2>${metricSwitch(key)}</div>
         <div class="rank-list" id="rank-${key}"></div></section>`;
       content.innerHTML=`<div class="intro"><div><h1>EPiQS funding</h1><p class="deck">Gordon and Betty Moore Foundation · Emergent Phenomena in Quantum Systems Initiative</p></div>
-        <div class="section-actions"><a class="action" href="${esc(internal('epiqs-funding.html?view=themes#themes'))}">Research themes</a><a class="action" href="${esc(mapPath)}">Open funding map ↗</a></div></div>
+        <div class="section-actions"><a class="action" href="#research-themes">Research themes</a><a class="action" href="${esc(mapPath)}">Open funding map ↗</a></div></div>
         <div class="stats-strip" id="grant-stats" aria-label="Totals for matching grants"></div>
         <div id="charts"><div class="charts-heading"><div><h2>Funding overview</h2><p>Choose a year, category, recipient or evidence status to filter the grants.</p></div><a id="view-grants" href="#directory"></a></div>
         <div id="chart-filters" aria-label="Selected filters"></div>
@@ -97,7 +97,10 @@
         <label>Grant category<select id="category"><option value="">All categories</option>${options(grants.map(g=>g.portfolio))}</select></label>
         <label>Evidence coverage<select id="coverage"><option value="">All grants</option><option value="verified">Verified works available</option><option value="missing">No verified works</option><option value="priority">All 41 priority grants</option><option value="target">Priority · 5+ published papers</option><option value="shortfall">Priority · fewer than 5 published</option></select></label></div>
         <div class="filter-tools"><details id="moreFilters"><summary>Institution and investigator filters</summary><div class="advanced"><label>Recipient institution<select id="recipient"><option value="">All recipients</option>${options(grants.map(g=>g.recipientOrganization))}</select></label><label>Investigator or named team<select id="person"><option value="">All investigators and teams</option>${options(personnel)}</select></label></div></details><button id="reset" class="clear">Clear filters</button></div>
-        <p id="result-count" class="result-line" role="status"></p><div id="grant-results"></div></section>${notes()}`;
+        <p id="result-count" class="result-line" role="status"></p><div id="grant-results"></div></section>${notes()}
+        <section id="research-themes" aria-labelledby="research-heading">
+          <div class="charts-heading"><div><h2 id="research-heading">Research themes</h2><p>All distinct works across the portfolio. Grant directory filters apply to the overview and directory above.</p></div></div>
+          <div id="theme-charts"><p role="status">Loading research themes…</p></div></section>`;
       const keys=['q','year','category','coverage','recipient','person'];
       for(const key of keys)byId(key).value=query.get(key)||'';
       if(byId('recipient').value||byId('person').value)byId('moreFilters').open=true;
@@ -292,12 +295,20 @@
       }
       renderPapers();
     }
-    if(query.get('view')==='themes'&&!query.has('grant')){
-      document.title='Research themes · EPiQS funding | Quantum Materials Explorer';
-      const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href='institutional-atlas/themes/themes.css?v=1';document.head.append(sheet);
-      const [{renderThemes},assignments]=await Promise.all([import('./themes/view.js?v=1'),load('epiqs-themes')]);
-      renderThemes(content,assignments,evidence,internal('epiqs-funding.html'));
-    } else if(!query.has('grant'))portfolio();
+    if(!query.has('grant')){
+      portfolio();
+      const host=byId('theme-charts');
+      try {
+        const [{renderThemes},assignments]=await Promise.all([import('./themes/view.js?v=2'),load('epiqs-themes')]);
+        renderThemes(host,assignments,evidence);
+        const target=['#themes','#subfields','#research-themes'].includes(location.hash)
+          ? location.hash.slice(1) : query.get('view')==='themes'?'themes':null;
+        if(target)byId(target).scrollIntoView();
+      } catch(error) {
+        host.innerHTML='<p role="alert">The research charts could not be loaded. Reload the page to try again.</p>';
+        console.error(error);
+      }
+    }
     else if(byGrant.has(query.get('grant')))detail(byGrant.get(query.get('grant')));
     else content.innerHTML=`<section class="empty-state"><h1>Grant not found</h1><p>No public EPiQS record matches ${esc(query.get('grant'))}.</p><a href="${esc(directoryUrl())}">Return to the grant directory</a></section>`;
   } catch(error) {

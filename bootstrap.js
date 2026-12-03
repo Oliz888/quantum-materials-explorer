@@ -26,7 +26,7 @@
       return;
     }
     if(document.body.dataset.view==='epiqs-funding') {
-      await load('institutional-atlas/epiqs.js?v=1');
+      await load('institutional-atlas/epiqs.js?v=2');
       return;
     }
     if(document.body.dataset.view==='institutional-atlas') {

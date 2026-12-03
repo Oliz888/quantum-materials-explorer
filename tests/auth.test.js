@@ -51,7 +51,7 @@ test('bootstrap waits for unlock; About and Physics Map do not load publication 
     const document={body:{dataset:{view}},createElement(){return {};},head:{appendChild(s){loaded.push(s.src);s.onload();}}};
     const task=vm.runInNewContext(fs.readFileSync(path.join(root,'bootstrap.js'),'utf8'),{window:{QMAuth:{ready}},document,console});
     await Promise.resolve();assert.equal(loaded.length,0);resolve();await task;
-    if(view==='epiqs-funding')assert.deepEqual(loaded,['institutional-atlas/epiqs.js?v=1']);
+    if(view==='epiqs-funding')assert.deepEqual(loaded,['institutional-atlas/epiqs.js?v=2']);
     else if(view==='institutional-atlas')assert.deepEqual(loaded,['institutional-atlas/data/bundle.js?v=6','institutional-atlas/atlas-core.js?v=7','institutional-atlas/atlas.js?v=7']);
     else if(view==='institutions')assert.deepEqual(loaded,['directory-core.js?v=2','directory.js?v=2']);
     else if(view==='about')assert.deepEqual(loaded,['about.js?v=1']);
@@ -67,7 +67,10 @@ test('all routes start locked, share navigation and have no eager dataset script
     assert.match(html,/href="about\.html"/);assert.match(html,/data-lock-site/);
     const nav=html.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)[0];
     assert.match(nav, /href="knowledge-graph-v2\.html"[^>]*>Field Map<\/a>/);
-    assert.ok(nav.includes('href="programs.html"'));
+    assert.match(nav, /href="programs\.html"[^>]*>Programs<\/a>\s*<a href="epiqs-funding\.html"[^>]*>Funding<\/a>\s*<a href="about\.html"/);
+    const funding = nav.match(/<a href="epiqs-funding\.html"([^>]*)>/)[1];
+    assert.equal(funding.includes('class="active"'),file==='epiqs-funding.html');
+    assert.equal(funding.includes('aria-current="page"'),file==='epiqs-funding.html');
     assert.doesNotMatch(nav,/href="(?:labs|federal)\.html"/);
     assert.doesNotMatch(html,/<script src="(?:data\.js|explorer\.js|graph-core\.js|institutional-atlas\/(?:data\/bundle|atlas-core|atlas)\.js)/);
     assert.doesNotMatch(html,/Materials (?:Discovery )?Hypergraph/);

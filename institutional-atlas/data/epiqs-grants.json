@@ -1,0 +1,3506 @@
+[
+  {
+    "awardId": "GBMF14097",
+    "awardTitle": "Support for the Fundamentals of Quantum Materials Winter School and Workshop",
+    "awardDate": "2026-09",
+    "amountUSD": 281250,
+    "termMonths": 60,
+    "recipientInstitution": "University of Maryland, Office of Research Administration",
+    "recipientOrganization": "University of Maryland",
+    "recipientHostId": "maryland",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14097",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Johnpierre Paglione is an organizer of the winter school. The grant PI is unverified.",
+      "personnelUrl": "https://fqm.physics.umd.edu/organizers",
+      "researchFocus": "In support of the annual Fundamentals of Quantum Materials Winter School and Workshop (2027-2031), assembling junior members of the quantum materials community for hand-on training and lectures.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14095",
+    "awardTitle": "Support for Quantum Materials Synthesis Symposia",
+    "awardDate": "2026-08",
+    "amountUSD": 500000,
+    "termMonths": 60,
+    "recipientInstitution": "Rutgers University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14095",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Sang-Wook Cheong directs the related center. A PI appointment for this award is unverified.",
+      "personnelUrl": "https://cqms.rutgers.edu/",
+      "researchFocus": "In support of annual Quantum Materials Synthesis symposia (2026-2030), which will assemble leading experts in quantum materials synthesis to discuss recent progress in the creation of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14251",
+    "awardTitle": "Bridge Support for Postdoctoral Researchers in Quantum Materials-Phase 1",
+    "awardDate": "2026-05",
+    "amountUSD": 3661871,
+    "termMonths": 12,
+    "recipientInstitution": "American Chemical Society",
+    "recipientOrganization": "American Chemical Society",
+    "recipientHostId": null,
+    "portfolio": "Bridge support",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14251",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14251",
+      "researchFocus": "To support talented postdoctoral researchers in the field of quantum materials for an additional year of training.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF14260",
+    "awardTitle": "Supplying the community with high-mobility quantum wells and polaritonic devices",
+    "awardDate": "2026-04",
+    "amountUSD": 813066,
+    "termMonths": 24,
+    "recipientInstitution": "Princeton University, Department of Electrical Engineering",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14260",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Loren Pfeiffer leads a group or facility in this research area. The grant PI is unverified.",
+      "personnelUrl": "https://engineering.princeton.edu/faculty/loren-pfeiffer",
+      "researchFocus": "To support a molecular beam epitaxy facility for the growth of record-mobility gallium arsenide devices, serving as a key materials source for scientists investigating emergent phenomena in two-dimensional electron systems.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF14096",
+    "awardTitle": "Elucidating the dynamics of innovation processes in quantum materials",
+    "awardDate": "2026-04",
+    "amountUSD": 1071729,
+    "termMonths": 60,
+    "recipientInstitution": "Indiana University, Luddy School of Informatics, Computing, and Engineering",
+    "recipientOrganization": "Indiana University Bloomington",
+    "recipientHostId": "indiana",
+    "portfolio": "Research on research & evaluation",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14096",
+    "epiqsEvidence": {
+      "personnel": "Staša Milojević",
+      "role": "Named project lead",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://news.iu.edu/luddy/live/news/51282-how-do-quantum-breakthroughs-happen-luddy",
+      "researchFocus": "To support a metascience study that builds a comprehensive, multi-source framework and dataset to illuminate the structure, dynamics, and innovation processes shaping quantum materials research.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14076",
+    "awardTitle": "Support for EPiQS Postdoctoral Symposia",
+    "awardDate": "2026-03",
+    "amountUSD": 708378,
+    "termMonths": 36,
+    "recipientInstitution": "University of California, Irvine School of Engineering",
+    "recipientOrganization": "University of California Irvine",
+    "recipientHostId": "uci",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14076",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14076",
+      "researchFocus": "In support of annual symposia (2026-2028) assembling junior members of the EPiQS grantee community.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF8682.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 651669,
+    "termMonths": 36,
+    "recipientInstitution": "California Institute of Technology, Division of Physics, Mathematics and Astronomy",
+    "recipientOrganization": "California Institute of Technology",
+    "recipientHostId": "caltech",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8682.01",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8682.01",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF8684.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 582070,
+    "termMonths": 36,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8684.01",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8684.01",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF8686.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 767000,
+    "termMonths": 36,
+    "recipientInstitution": "Stanford University, Department of Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8686.01",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Srinivas Raghu led or participated in the preceding award. The appointment for this renewal is unverified.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=experimenting-with-virtual-community-building",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 6
+    }
+  },
+  {
+    "awardId": "GBMF8688.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 705935,
+    "termMonths": 36,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8688.01",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Dung-Hai Lee; Ehud Altman led or participated in the preceding award. The appointment for this renewal is unverified.",
+      "personnelUrl": "https://physics.berkeley.edu/sites/default/files/mag_2020_final-compressed_more.pdf#page=8",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF8690.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 707804,
+    "termMonths": 36,
+    "recipientInstitution": "University of California, Santa Barbara Kavli Institute for Theoretical Physics",
+    "recipientOrganization": "University of California Santa Barbara",
+    "recipientHostId": "ucsb",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8690.01",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8690.01",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF8683.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 724718,
+    "termMonths": 36,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8683.01",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8683.01",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF8685.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 599022,
+    "termMonths": 36,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8685.01",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Duncan Haldane; David Huse; Shivaji Sondhi led or participated in the preceding award. The appointment for this renewal is unverified.",
+      "personnelUrl": "https://phy.princeton.edu/news/princeton-quantum-theorists-awarded-moore-foundation-grant-form-emergent-phenomena-quantum",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF8691.01",
+    "awardTitle": "Continued Support for Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2026-02",
+    "amountUSD": 743776,
+    "termMonths": 36,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics and Institute for Condensed Matter Theory",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8691.01",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Taylor Hughes; Smitha Vishveshwara led or participated in the preceding award. The appointment for this renewal is unverified.",
+      "personnelUrl": "https://physics.illinois.edu/news/34786",
+      "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF12766",
+    "awardTitle": "Aravind Devarakonda, Moore Fellow in Materials Synthesis",
+    "awardDate": "2024-07",
+    "amountUSD": 1200000,
+    "termMonths": 48,
+    "recipientInstitution": "Columbia University, Department of Applied Physics and Applied Mathematics",
+    "recipientOrganization": "Columbia University",
+    "recipientHostId": "columbia",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF12766",
+    "epiqsEvidence": {
+      "personnel": "Aravind Devarakonda",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF12766",
+      "researchFocus": "In support of the laboratory of Dr. Aravind Devarakonda, which will investigate topologically ordered and correlated electronic phases through exploratory synthesis of novel low-dimensional and superlattice materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF12765",
+    "awardTitle": "Linda Ye, Moore Fellow in Materials Synthesis",
+    "awardDate": "2024-06",
+    "amountUSD": 1200000,
+    "termMonths": 48,
+    "recipientInstitution": "California Institute of Technology, Division of Physics, Mathematics and Astronomy",
+    "recipientOrganization": "California Institute of Technology",
+    "recipientHostId": "caltech",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF12765",
+    "epiqsEvidence": {
+      "personnel": "Linda Ye",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF12765",
+      "researchFocus": "In support of the laboratory of Dr. Linda Ye, which will target exploratory synthesis of exotic novel magnetic and superconducting materials and development of high-pressure materials synthesis approaches.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF12760",
+    "awardTitle": "Development of a Quantum-Limited Atomic Force Microscope",
+    "awardDate": "2024-04",
+    "amountUSD": 1500000,
+    "termMonths": 42,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF12760",
+    "epiqsEvidence": {
+      "personnel": "Michael Crommie; Eric Y. Ma; Alp Sipahigil; Feng Wang",
+      "role": "Named project team",
+      "personnelNote": "The laboratory lists the team without naming a lead PI.",
+      "personnelUrl": "https://sites.google.com/berkeley.edu/ma-lab/home",
+      "researchFocus": "To support the development of a novel quantum-limited atomic force microscope with unprecedented force sensitivity and atomic spatial resolution, which will enable new insights into charge order, quantum melting processes, and topologically protected states.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF12761",
+    "awardTitle": "Development of a Noise-Correlation Angle-Resolved Photoemission Spectroscopy Instrument",
+    "awardDate": "2024-04",
+    "amountUSD": 1316500,
+    "termMonths": 36,
+    "recipientInstitution": "Institut National de la Recherche Scientifique",
+    "recipientOrganization": "Institut national de la recherche scientifique",
+    "recipientHostId": null,
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF12761",
+    "epiqsEvidence": {
+      "personnel": "Fabio Boschini; Eduardo da Silva Neto; Alexander Kemper",
+      "role": "Named project team",
+      "personnelNote": "The laboratory lists the team without naming a lead PI.",
+      "personnelUrl": "https://campuspress.yale.edu/dasilvaneto/news/",
+      "researchFocus": "To support the development of a novel noise-correlation angle-resolved photoemission spectroscopy instrument capable of mapping dynamic electron correlations.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9615.01",
+    "awardTitle": "Supplying the Quantum Materials Community with Record-Mobility Gallium Arsenide Quantum Wells",
+    "awardDate": "2024-01",
+    "amountUSD": 700000,
+    "termMonths": 24,
+    "recipientInstitution": "Princeton University, Department of Electrical Engineering",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9615.01",
+    "epiqsEvidence": {
+      "personnel": "Loren Pfeiffer",
+      "role": "Award linked to individual in paper",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.mdpi.com/2079-4991/14/21/1691",
+      "researchFocus": "To support a molecular beam epitaxy facility for growth of record-mobility gallium arsenide quantum wells, as a key source of materials for scientists specializing in investigations of emergent phenomena in two-dimensional electron systems.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF11918",
+    "awardTitle": "Support for EPiQS Postdoctoral Symposia",
+    "awardDate": "2023-03",
+    "amountUSD": 578925,
+    "termMonths": 36,
+    "recipientInstitution": "University of Texas at Austin, Department of Physics",
+    "recipientOrganization": "University of Texas at Austin",
+    "recipientHostId": "ut-austin",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF11918",
+    "epiqsEvidence": {
+      "personnel": "Edoardo Baldini",
+      "role": "Registered lead investigator",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://api.crossref.org/works/10.37807/gbmf11918",
+      "researchFocus": "In support of symposia assembling junior members of the EPiQS grantee community.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9062.01",
+    "awardTitle": "Judy Cha Materials Synthesis Investigator",
+    "awardDate": "2022-07",
+    "amountUSD": 1318048,
+    "termMonths": 36,
+    "recipientInstitution": "Cornell University, Department of Materials Science and Engineering",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9062.01",
+    "epiqsEvidence": {
+      "personnel": "Judy Cha",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9062.01",
+      "researchFocus": "To support scientific research by Dr. Judy Cha, including development of in situ probes for monitoring materials growth by chemical vapor deposition as well as development of scalable fabrication processes for nanostructure-based quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 7,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF10748",
+    "awardTitle": "Creating a Quantum Materials Community with Depth and Diversity",
+    "awardDate": "2022-06",
+    "amountUSD": 787500,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10748",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF10748",
+      "researchFocus": "To support the creation of a diverse cohort of physicists in the field of quantum materials and provide professional networking and mentoring opportunities.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF11071",
+    "awardTitle": "Exploring High-temperature Topological Superconductivity in Twisted Cuprate Structures",
+    "awardDate": "2022-05",
+    "amountUSD": 1479160,
+    "termMonths": 48,
+    "recipientInstitution": "University of British Columbia, Department of Physics & Astronomy",
+    "recipientOrganization": "University of British Columbia",
+    "recipientHostId": null,
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF11071",
+    "epiqsEvidence": {
+      "personnel": "Ziliang Ye; Andrea Damascelli; Douglas Bonn; Marcel Franz; Sarah Burke",
+      "role": "Named project researcher(s)",
+      "personnelNote": "Ziliang Ye leads the collaboration. The other four researchers are named team members.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "In support of theoretical and experimental investigations of topological superconductivity in twisted two-dimensional cuprate structures.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF11069",
+    "awardTitle": "Novel Double Angle-Resolved Photoemission Spectrometer to Probe Electron Correlations in Quantum Materials",
+    "awardDate": "2022-04",
+    "amountUSD": 1599461,
+    "termMonths": 48,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF11069",
+    "epiqsEvidence": {
+      "personnel": "Fahad Mahmood",
+      "role": "Named project researcher(s)",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "In support of developing a double angle-resolved photoemission spectroscopy instrument capable of detecting entangled pairs of electrons and revealing the nature of electron correlations in a variety of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF11070",
+    "awardTitle": "Predicting Zero-Magnetic-Field Fractional Topological States in Twisted Graphene Systems",
+    "awardDate": "2022-04",
+    "amountUSD": 675000,
+    "termMonths": 36,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF11070",
+    "epiqsEvidence": {
+      "personnel": "Bogdan Andrei Bernevig; Oskar Vafek",
+      "role": "Named project researcher(s)",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "In support of developing a theoretical model to predict novel fractional topological states at zero magnetic field in twisted bilayer and trilayer graphene systems.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 53,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF10731",
+    "awardTitle": "Exploring the Limits of High-Temperature Superconductivity",
+    "awardDate": "2021-08",
+    "amountUSD": 285025,
+    "termMonths": 48,
+    "recipientInstitution": "University of Rochester, Department of Mechanical Engineering",
+    "recipientOrganization": "University of Rochester",
+    "recipientHostId": "rochester",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10731",
+    "epiqsEvidence": {
+      "personnel": "Ranga Dias; Ashkan Salamat; Audrey Grockowiak",
+      "role": "Named co-awardees",
+      "personnelNote": "The university names the original joint recipients.",
+      "personnelUrl": "https://www.unlv.edu/news/accomplishments/ashkan-salamat-3",
+      "researchFocus": "In support of discovering new hydrogen-rich high-temperature superconductors, training the next generation of quantum materials experimentalists in a suite of high-pressure techniques, and building strong ties between the high-pressure and quantum materials communities.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10637",
+    "awardTitle": "Kwabena Bediako, Moore Fellow in Materials Synthesis",
+    "awardDate": "2021-07",
+    "amountUSD": 1320000,
+    "termMonths": 49,
+    "recipientInstitution": "University of California, Berkeley College of Chemistry",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10637",
+    "epiqsEvidence": {
+      "personnel": "Kwabena Bediako",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF10637",
+      "researchFocus": "In support of the laboratory of Dr. Kwabena Bediako, which will target exploratory synthesis of new classes of two-dimensional and layered materials hosting novel emergent electronic and magnetic phenomena.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10638",
+    "awardTitle": "Joseph Falson, Moore Fellow in Materials Synthesis",
+    "awardDate": "2021-07",
+    "amountUSD": 1320000,
+    "termMonths": 48,
+    "recipientInstitution": "California Institute of Technology, Division of Engineering and Applied Science",
+    "recipientOrganization": "California Institute of Technology",
+    "recipientHostId": "caltech",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10638",
+    "epiqsEvidence": {
+      "personnel": "Joseph Falson",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF10638",
+      "researchFocus": "In support of the laboratory of Dr. Joseph Falson, which will pursue synthesis of ultrapure oxides and halides by molecular beam epitaxy.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10277",
+    "awardTitle": "New Techniques for In-situ Manipulation of van der Waals Materials",
+    "awardDate": "2021-07",
+    "amountUSD": 1339351,
+    "termMonths": 48,
+    "recipientInstitution": "Columbia University, Department of Mechanical Engineering",
+    "recipientOrganization": "Columbia University",
+    "recipientHostId": "columbia",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10277",
+    "epiqsEvidence": {
+      "personnel": "James Hone; Cory Dean",
+      "role": "Named project researcher(s)",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "In support of developing new experimental techniques for rapid in-situ tuning of moiré superlattices, by creating van der Waals materials in which the twist angle between the atomic layers can be precisely controlled by external electrical signals.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10436",
+    "awardTitle": "Accelerating Machine-Learning-Driven Discovery in Quantum Materials",
+    "awardDate": "2021-07",
+    "amountUSD": 800000,
+    "termMonths": 48,
+    "recipientInstitution": "Cornell University, Laboratory of Atomic and Solid State Physics",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10436",
+    "epiqsEvidence": {
+      "personnel": "Eun-Ah Kim",
+      "role": "Award linked to individual in paper",
+      "personnelNote": "The acknowledgment attributes this award to E.-A.K. The author list identifies Eun-Ah Kim.",
+      "personnelUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12993970/",
+      "researchFocus": "To support development of machine learning algorithms for discovery of novel quantum phases of matter in large experimental data sets.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 6,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10279",
+    "awardTitle": "Investigating Spatially Resolved Electrical Transport in Strange Metals",
+    "awardDate": "2021-06",
+    "amountUSD": 1296058,
+    "termMonths": 48,
+    "recipientInstitution": "University of California, Santa Barbara Department of Physics",
+    "recipientOrganization": "University of California Santa Barbara",
+    "recipientHostId": "ucsb",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10279",
+    "epiqsEvidence": {
+      "personnel": "Ania Jayich; Andrew Lucas",
+      "role": "Named project researcher(s)",
+      "personnelNote": "The foundation lists both project researchers.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "In support of ultrasensitive spatially resolved measurements of the electrical transport in \"strange metals\" and theoretical frameworks to guide and interpret these measurements.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10215",
+    "awardTitle": "A Novel Micro-cantilever Microscope for Zeptowatt Measurements of Quantum Fluctuations in Correlated Materials.",
+    "awardDate": "2021-06",
+    "amountUSD": 1955251,
+    "termMonths": 48,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10215",
+    "epiqsEvidence": {
+      "personnel": "Jenny Hoffman",
+      "role": "Named project researcher(s)",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "To support developing a unique pendulum atomic force microscope to image the local dynamics of quantum fluctuations of emergent quantum states in strongly correlated materials with atomic-scale resolution at very low temperatures.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF10276",
+    "awardTitle": "Novel terahertz spectrometer for investigations of emergent quantum states in strongly correlated materials.",
+    "awardDate": "2021-04",
+    "amountUSD": 923084,
+    "termMonths": 48,
+    "recipientInstitution": "University of California, Irvine Department of Physics and Astronomy",
+    "recipientOrganization": "University of California Irvine",
+    "recipientHostId": "uci",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10276",
+    "epiqsEvidence": {
+      "personnel": "Jing Xia",
+      "role": "Named project researcher(s)",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+      "researchFocus": "To support developing an ultrasensitive terahertz magneto-optical Kerr effect (MOKE) spectrometer to identify and characterize emergent quantum states in strongly correlated materials at very low temperatures.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 4,
+      "preprints": 2
+    }
+  },
+  {
+    "awardId": "GBMF10104",
+    "awardTitle": "Substrate-on-Demand Program: Phase Two",
+    "awardDate": "2021-03",
+    "amountUSD": 779460,
+    "termMonths": 36,
+    "recipientInstitution": "Rutgers University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF10104",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Sang-Wook Cheong directs the related center. A PI appointment for this award is unverified.",
+      "personnelUrl": "https://cqms.rutgers.edu/",
+      "researchFocus": "In support of continued operation of the \"substrate-on-demand\" program, which accelerates discovery by providing researchers in the quantum materials community with custom-designed substrates for thin-film growth of novel quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9616",
+    "awardTitle": "Second Phase of the QuantEmX Scientist Exchange Program",
+    "awardDate": "2020-10",
+    "amountUSD": 1080887,
+    "termMonths": 48,
+    "recipientInstitution": "Institute for Complex Adaptive Matter",
+    "recipientOrganization": "Institute for Complex Adaptive Matter",
+    "recipientHostId": null,
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9616",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9616",
+      "researchFocus": "In support of the QuantEmX scientist exchange program and scientific workshops to facilitate new collaborations in the quantum materials community.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 19,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9615",
+    "awardTitle": "Supplying the Quantum Materials Community with Record-Mobility Gallium Arsenide Quantum Wells",
+    "awardDate": "2020-06",
+    "amountUSD": 1005400,
+    "termMonths": 36,
+    "recipientInstitution": "Princeton University, Department of Electrical Engineering",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9615",
+    "epiqsEvidence": {
+      "personnel": "Loren N. Pfeiffer",
+      "role": "Award linked to individual in paper",
+      "personnelNote": "The acknowledgment attributes sample preparation support to L.N.P.",
+      "personnelUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10756197/",
+      "researchFocus": "In support of a molecular beam epitaxy facility for growth of high-mobility gallium arsenide quantum wells, as a key source of materials for the scientific community specializing in investigations of emergent phenomena in two-dimensional electron systems.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 8,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9461",
+    "awardTitle": "M. Zahid Hasan Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1830000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9461",
+    "epiqsEvidence": {
+      "personnel": "M. Zahid Hasan",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9461",
+      "researchFocus": "In support of the discovery and characterization of novel topological materials using terahertz spectroscopy coupled with first-principles theory.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 47,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF9462",
+    "awardTitle": "Tony Heinz Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9462",
+    "epiqsEvidence": {
+      "personnel": "Tony Heinz",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9462",
+      "researchFocus": "In support of scientific research aimed at engineering two-dimensional heterostructures to investigate new emergent phenomena arising from strong electron correlations.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 11,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF9466",
+    "awardTitle": "Nai-Phuan Ong Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1600000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9466",
+    "epiqsEvidence": {
+      "personnel": "Nai-Phuan Ong",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9466",
+      "researchFocus": "In support of experimental research aimed at characterizing emergent phenomena in topological superconductors, quantum spin liquids and magnetic Weyl semimetals.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 8,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9469",
+    "awardTitle": "Ali Yazdani Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 2060000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9469",
+    "epiqsEvidence": {
+      "personnel": "Ali Yazdani",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9469",
+      "researchFocus": "In support of scientific research aimed at harnessing the power of high-resolution scanning tunneling microscopy to directly probe electronic excitations in topological and correlated quantum materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 23,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9470",
+    "awardTitle": "Ming Yi Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "Rice University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rice University",
+    "recipientHostId": "rice",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9470",
+    "epiqsEvidence": {
+      "personnel": "Ming Yi",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9470",
+      "researchFocus": "In support of experimental research aimed at developing a suite of perturbative tuning devices coupled with ARPES spectroscopy to characterize the phenomenology in quantum materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 36,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9458",
+    "awardTitle": "Daniel Dessau Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Colorado at Boulder, Department of Physics",
+    "recipientOrganization": "University of Colorado Boulder",
+    "recipientHostId": "colorado",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9458",
+    "epiqsEvidence": {
+      "personnel": "Daniel Dessau",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9458",
+      "researchFocus": "In support of investigations of strongly correlated and topological materials using low-temperature angle-resolved photoemission spectroscopy.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 5,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9460",
+    "awardTitle": "David Goldhaber-Gordon Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1950000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Geballe Laboratory for Advanced Materials",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9460",
+    "epiqsEvidence": {
+      "personnel": "David Goldhaber-Gordon",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9460",
+      "researchFocus": "In support of experimental research aimed at exploring and manipulating emergent topological order in atomically thin materials and heterostructures.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 18,
+      "preprints": 2
+    }
+  },
+  {
+    "awardId": "GBMF9452",
+    "awardTitle": "Peter Abbamonte Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 2010000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9452",
+    "epiqsEvidence": {
+      "personnel": "Peter Abbamonte",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9452",
+      "researchFocus": "In support of experimental research to explore charge dynamics in quantum materials, such as metals that exhibit strange-metal behavior and superconductors, using electron scattering and spectroscopy techniques.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 27,
+      "preprints": 7
+    }
+  },
+  {
+    "awardId": "GBMF9457",
+    "awardTitle": "Séamus Davis Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "Cornell University, Laboratory of Atomic and Solid State Physics",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9457",
+    "epiqsEvidence": {
+      "personnel": "Séamus Davis",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9457",
+      "researchFocus": "In support of investigations of strongly correlated materials and exotic quantum fluids using scanning tunneling microscopy and spin noise spectroscopy.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 19,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9463",
+    "awardTitle": "Pablo Jarillo-Herrero Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9463",
+    "epiqsEvidence": {
+      "personnel": "Pablo Jarillo-Herrero",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9463",
+      "researchFocus": "In support of investigations of emergent phenomena arising from electron correlations and topological order in heterostructures of two-dimensional materials assembled with a controlled twist angle between layers.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 29,
+      "preprints": 7
+    }
+  },
+  {
+    "awardId": "GBMF9459",
+    "awardTitle": "Nuh Gedik Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1808744,
+    "termMonths": 60,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9459",
+    "epiqsEvidence": {
+      "personnel": "Nuh Gedik",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9459",
+      "researchFocus": "In support of experimental research aimed at achieving optical control of topological properties and ordered phases in quantum materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 33,
+      "preprints": 5
+    }
+  },
+  {
+    "awardId": "GBMF9453",
+    "awardTitle": "Eva Andrei Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1960000,
+    "termMonths": 60,
+    "recipientInstitution": "Rutgers University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9453",
+    "epiqsEvidence": {
+      "personnel": "Eva Andrei",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9453",
+      "researchFocus": "In support of experimental investigations of superconductivity and strongly correlated electronic phases in graphene and other atomically thin materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 15,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF9465",
+    "awardTitle": "Vidya Madhavan Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9465",
+    "epiqsEvidence": {
+      "personnel": "Vidya Madhavan",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9465",
+      "researchFocus": "In support of the development of photon- and gated- scanning tunneling microscopy capable of monitoring non-equilibrium electron dynamics and quantum critical phenomena in atomically thin materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 7,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF9471",
+    "awardTitle": "Andrea Franchini Young Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Santa Barbara Department of Physics",
+    "recipientOrganization": "University of California Santa Barbara",
+    "recipientHostId": "ucsb",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9471",
+    "epiqsEvidence": {
+      "personnel": "Andrea Franchini Young",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9471",
+      "researchFocus": "In support of experimental research aimed at investigating correlated topological phases in atomically thin materials using a suite of nanofabrication, electrical measurement and scanning probe techniques.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 27,
+      "preprints": 2
+    }
+  },
+  {
+    "awardId": "GBMF9454",
+    "awardTitle": "Peter Armitage Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "Johns Hopkins University, Department of Physics and Astronomy",
+    "recipientOrganization": "Johns Hopkins University",
+    "recipientHostId": "johns-hopkins",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9454",
+    "epiqsEvidence": {
+      "personnel": "Peter Armitage",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9454",
+      "researchFocus": "In support of the development of novel techniques for investigations of emergent properties of quantum materials using linear and nonlinear terahertz spectroscopy.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 13,
+      "preprints": 5
+    }
+  },
+  {
+    "awardId": "GBMF9455",
+    "awardTitle": "Dmitri Basov Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1600000,
+    "termMonths": 60,
+    "recipientInstitution": "Columbia University, Department of Physics",
+    "recipientOrganization": "Columbia University",
+    "recipientHostId": "columbia",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9455",
+    "epiqsEvidence": {
+      "personnel": "Dmitri Basov",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9455",
+      "researchFocus": "In support of scientific research aimed at exploring exotic quantum states in atomically thin materials using a suite of nano-optical experimental techniques.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 14,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9456",
+    "awardTitle": "Collin Broholm Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1630000,
+    "termMonths": 60,
+    "recipientInstitution": "Johns Hopkins University, Department of Physics and Astronomy",
+    "recipientOrganization": "Johns Hopkins University",
+    "recipientHostId": "johns-hopkins",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9456",
+    "epiqsEvidence": {
+      "personnel": "Collin Broholm",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9456",
+      "researchFocus": "In support of the development and applications of novel neutron scattering techniques for investigations of exotic forms of magnetism in materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 19,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF9464",
+    "awardTitle": "Alessandra Lanzara Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1900000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9464",
+    "epiqsEvidence": {
+      "personnel": "Alessandra Lanzara",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9464",
+      "researchFocus": "In support of the development and applications of a novel real- and momentum-space electron microscope with an unprecedented combination of high energy, momentum and spatial resolutions, and a capability to monitor non-equilibrium electron dynamics.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9467",
+    "awardTitle": "Joseph Orenstein Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9467",
+    "epiqsEvidence": {
+      "personnel": "Joseph Orenstein",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9467",
+      "researchFocus": "In support of investigations of electronic states at interfaces between different topological phases using optical methods.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9468",
+    "awardTitle": "Amir Yacoby Experimental Investigator Award",
+    "awardDate": "2020-05",
+    "amountUSD": 1760000,
+    "termMonths": 60,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9468",
+    "epiqsEvidence": {
+      "personnel": "Amir Yacoby",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9468",
+      "researchFocus": "To support the development of new techniques for probing quantum materials using scattering of spin waves, and the development of artificial topological superconductors.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 21,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9212",
+    "awardTitle": "Fostering Scientific Exchange Among Junior Researchers in Quantum Materials",
+    "awardDate": "2020-01",
+    "amountUSD": 278000,
+    "termMonths": 24,
+    "recipientInstitution": "University of Pennsylvania, Department of Physics and Astronomy",
+    "recipientOrganization": "University of Pennsylvania",
+    "recipientHostId": "penn",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9212",
+    "epiqsEvidence": {
+      "personnel": "Liang Wu; Matteo Mitrano",
+      "role": "Named recipient groups",
+      "personnelNote": "The institutional announcement identifies the Wu and Mitrano groups as joint award recipients.",
+      "personnelUrl": "https://mitrano.physics.harvard.edu/news/moore-foundation-epiqs-grant-awarded",
+      "researchFocus": "In support of annual symposia and other meetings for postdoctoral researchers and graduate students in the field of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9062",
+    "awardTitle": "Judy Cha Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 381952,
+    "termMonths": 60,
+    "recipientInstitution": "Yale University, Department of Mechanical Engineering and Materials Science",
+    "recipientOrganization": "Yale University",
+    "recipientHostId": "yale",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9062",
+    "epiqsEvidence": {
+      "personnel": "Judy Cha",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9062",
+      "researchFocus": "To support scientific research by Dr. Judy Cha, including development of in situ probes for monitoring materials growth by chemical vapor deposition as well as development of scalable fabrication processes for nanostructure-based quantum materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF9063",
+    "awardTitle": "Cui-Zu Chang Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1900000,
+    "termMonths": 60,
+    "recipientInstitution": "Pennsylvania State University, Office of Sponsored Programs",
+    "recipientOrganization": "Pennsylvania State University",
+    "recipientHostId": "penn-state",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9063",
+    "epiqsEvidence": {
+      "personnel": "Cui-Zu Chang",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9063",
+      "researchFocus": "In support of scientific research by Dr. Cui-Zu Chang, improving synthesis methods for high-temperature quantum anomalous Hall (QAH) insulators and QAH/superconductor hybrid structures.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 51,
+      "preprints": 9
+    }
+  },
+  {
+    "awardId": "GBMF9064",
+    "awardTitle": "Leslie Schoop Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 2000001,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Chemistry",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9064",
+    "epiqsEvidence": {
+      "personnel": "Leslie Schoop",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9064",
+      "researchFocus": "In support of scientific research by Dr. Leslie Schoop to explore the synthesis of layered magnetic materials, correlated topological materials, and novel two-dimensional materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 42,
+      "preprints": 7
+    }
+  },
+  {
+    "awardId": "GBMF9065",
+    "awardTitle": "Chang-Beom Eom Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Wisconsin-Madison, Research and Sponsored Programs",
+    "recipientOrganization": "University of Wisconsin–Madison",
+    "recipientHostId": "wisconsin",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9065",
+    "epiqsEvidence": {
+      "personnel": "Chang-Beom Eom",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9065",
+      "researchFocus": "In support of scientific research by Dr. Chang-Beom Eom aiming to control stoichiometry and point defects in complex oxide epitaxial thin film materials and heterostructure interfaces.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 35,
+      "preprints": 10
+    }
+  },
+  {
+    "awardId": "GBMF9066",
+    "awardTitle": "Robert Cava Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Chemistry",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9066",
+    "epiqsEvidence": {
+      "personnel": "Robert Cava",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9066",
+      "researchFocus": "In support of scientific research by Dr. Robert Cava to explore the \"molecules in metals\" model for magnetic and electronic materials, new superconducting high entropy alloys, and the hydrothermal method for iridate growth.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 18,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9067",
+    "awardTitle": "James Analytis Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1870000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9067",
+    "epiqsEvidence": {
+      "personnel": "James Analytis",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9067",
+      "researchFocus": "In support of scientific research by Dr. James Analytis exploring the synthesis of novel materials with electrically or magnetically active properties that arise due to strong quantum interactions and low symmetries.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 11,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9068",
+    "awardTitle": "Ian Fisher Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 2000000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9068",
+    "epiqsEvidence": {
+      "personnel": "Ian Fisher",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9068",
+      "researchFocus": "In support of scientific research by Dr. Ian Fisher aiming to discover materials and develop tools to elucidate the role of higher-order multipolar order in quantum materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 15,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF9069",
+    "awardTitle": "David Mandrus Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Tennessee, Department of Materials Science and Engineering",
+    "recipientOrganization": "University of Tennessee Knoxville",
+    "recipientHostId": "tennessee",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9069",
+    "epiqsEvidence": {
+      "personnel": "David Mandrus",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9069",
+      "researchFocus": "In support of scientific research by Dr. David Mandrus on quantum spin liquid materials, the spintronic functionalities of magnetic Weyl semimetals, and tuning magnetic states of materials with electrical currents.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 67,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF9070",
+    "awardTitle": "Joseph Checkelsky Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 2118119,
+    "termMonths": 60,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9070",
+    "epiqsEvidence": {
+      "personnel": "Joseph Checkelsky",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9070",
+      "researchFocus": "In support of scientific research by Dr. Joseph Checkelsky on realizing \"toy models\" of exotic electronic structure in real materials, namely isolated kagome layers and Lieb and Dice lattices.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 31,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF9071",
+    "awardTitle": "Johnpierre Paglione Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1878000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Maryland, Department of Physics",
+    "recipientOrganization": "University of Maryland",
+    "recipientHostId": "maryland",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9071",
+    "epiqsEvidence": {
+      "personnel": "Johnpierre Paglione",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9071",
+      "researchFocus": "In support of scientific research by Dr. Johnpierre Paglione aiming to improve the protocols and techniques for synthesizing quantum materials and accelerate materials discovery via machine learning techniques.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 67,
+      "preprints": 9
+    }
+  },
+  {
+    "awardId": "GBMF9072",
+    "awardTitle": "Harold Hwang Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9072",
+    "epiqsEvidence": {
+      "personnel": "Harold Hwang",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9072",
+      "researchFocus": "In support of scientific research by Dr. Harold Hwang, utilizing \"soft chemistry\" approaches for thin-film synthesis of oxide and hybrid quantum materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 31,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF9073",
+    "awardTitle": "Darrell Schlom Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1930000,
+    "termMonths": 60,
+    "recipientInstitution": "Cornell University, Department of Materials Science and Engineering",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9073",
+    "epiqsEvidence": {
+      "personnel": "Darrell Schlom",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9073",
+      "researchFocus": "In support of scientific research by Dr. Darrell Schlom aiming to synthesize odd-parity topological superconductors and higher-temperature multiferroic materials.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 30,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF9074",
+    "awardTitle": "Ivan Bozovic Materials Synthesis Investigator",
+    "awardDate": "2019-11",
+    "amountUSD": 1427411,
+    "termMonths": 60,
+    "recipientInstitution": "Yale University, Department of Chemistry",
+    "recipientOrganization": "Yale University",
+    "recipientHostId": "yale",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF9074",
+    "epiqsEvidence": {
+      "personnel": "Ivan Bozovic",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9074",
+      "researchFocus": "In support of scientific research by Dr. Ivan Bozovic on the synthesis of cuprate superconductors, two-dimensional topological quantum materials, and metal hydrides by atomic-layer-by-layer molecular beam epitaxy.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 19,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF8682",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 987671,
+    "termMonths": 66,
+    "recipientInstitution": "California Institute of Technology, Division of Physics, Mathematics and Astronomy",
+    "recipientOrganization": "California Institute of Technology",
+    "recipientHostId": "caltech",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8682",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8682",
+      "researchFocus": "Theory of emergent phenomena in quantum materials at Caltech. Moore gives no narrower materials system for this award.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 36,
+      "preprints": 2
+    }
+  },
+  {
+    "awardId": "GBMF8683",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1273800,
+    "termMonths": 66,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8683",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8683",
+      "researchFocus": "Theory of emergent phenomena in quantum materials at Harvard. The award description gives no narrower materials system.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 56,
+      "preprints": 5
+    }
+  },
+  {
+    "awardId": "GBMF8685",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1148000,
+    "termMonths": 66,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8685",
+    "epiqsEvidence": {
+      "personnel": "Duncan Haldane; David Huse; Shivaji Sondhi",
+      "role": "Named co-awardees",
+      "personnelNote": "Princeton names three awardees without ranking them.",
+      "personnelUrl": "https://phy.princeton.edu/news/princeton-quantum-theorists-awarded-moore-foundation-grant-form-emergent-phenomena-quantum",
+      "researchFocus": "Collective electronic behavior and theoretical approaches to emergent phases of quantum matter.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 147,
+      "preprints": 5
+    }
+  },
+  {
+    "awardId": "GBMF8686",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1163226,
+    "termMonths": 66,
+    "recipientInstitution": "Stanford University, Department of Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8686",
+    "epiqsEvidence": {
+      "personnel": "Srinivas Raghu",
+      "role": "Confirmed PI",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=experimenting-with-virtual-community-building",
+      "researchFocus": "Theory of emergent phenomena in quantum materials at Stanford.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 84,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF8690",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1463816,
+    "termMonths": 66,
+    "recipientInstitution": "University of California, Santa Barbara Kavli Institute for Theoretical Physics",
+    "recipientOrganization": "University of California Santa Barbara",
+    "recipientHostId": "ucsb",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8690",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8690",
+      "researchFocus": "Theory of emergent phenomena in quantum materials at the Kavli Institute for Theoretical Physics.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 58,
+      "preprints": 6
+    }
+  },
+  {
+    "awardId": "GBMF8691",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1157651,
+    "termMonths": 66,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics and Institute for Condensed Matter Theory",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8691",
+    "epiqsEvidence": {
+      "personnel": "Taylor Hughes; Smitha Vishveshwara",
+      "role": "PI and co-PI identified",
+      "personnelNote": "Taylor Hughes is PI and Smitha Vishveshwara is co-PI.",
+      "personnelUrl": "https://physics.illinois.edu/news/34786",
+      "researchFocus": "Topology, strongly correlated matter and nonequilibrium quantum phenomena, including computational methods.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 39,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF8684",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1222219,
+    "termMonths": 66,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8684",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8684",
+      "researchFocus": "Theory of emergent phenomena in quantum materials at MIT.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 27,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF8688",
+    "awardTitle": "Emergent Phenomena in Quantum Systems Theory Center",
+    "awardDate": "2019-07",
+    "amountUSD": 1310125,
+    "termMonths": 66,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF8688",
+    "epiqsEvidence": {
+      "personnel": "Dung-Hai Lee; Ehud Altman",
+      "role": "PI and co-PI identified",
+      "personnelNote": "Dung-Hai Lee is PI and Ehud Altman is co-PI for the phase starting in 2019.",
+      "personnelUrl": "https://physics.berkeley.edu/sites/default/files/mag_2020_final-compressed_more.pdf#page=8",
+      "researchFocus": "Theory of emergent phenomena in quantum materials at the Berkeley center.",
+      "priority": true
+    },
+    "publicationCounts": {
+      "published": 11,
+      "preprints": 4
+    }
+  },
+  {
+    "awardId": "GBMF4533.01",
+    "awardTitle": "Dimitri Basov Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2018-10",
+    "amountUSD": 571472,
+    "termMonths": 12,
+    "recipientInstitution": "Columbia University, Department of Physics",
+    "recipientOrganization": "Columbia University",
+    "recipientHostId": "columbia",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4533.01",
+    "epiqsEvidence": {
+      "personnel": "Dimitri Basov",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4533.01",
+      "researchFocus": "In support of leading-edge research that uses light to modify and ultimately control the properties of strongly correlated electron materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF7481",
+    "awardTitle": "Fostering Scientific Exchange Among Junior Researchers in Quantum Materials",
+    "awardDate": "2018-06",
+    "amountUSD": 240000,
+    "termMonths": 24,
+    "recipientInstitution": "Stanford University, Department of Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF7481",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF7481",
+      "researchFocus": "In support of annual symposia and other meetings and seminars for junior researchers--postdoctoral and graduate students--in the field of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF6760",
+    "awardTitle": "Julia Mundy, Moore Fellow in Materials Synthesis",
+    "awardDate": "2018-02",
+    "amountUSD": 1320000,
+    "termMonths": 36,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF6760",
+    "epiqsEvidence": {
+      "personnel": "Julia Mundy",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF6760",
+      "researchFocus": "In support of the laboratory of Dr. Julia Mundy, which will target exploratory synthesis and characterization of metastable complex oxides where the local chemical environment can be tuned at the atomic scale.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF6791",
+    "awardTitle": "Entanglement Entropy for Many-body Localization and Fermi-Hubbard Physics",
+    "awardDate": "2017-11",
+    "amountUSD": 513962,
+    "termMonths": 24,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF6791",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Markus Greiner leads a group or facility in this research area. The grant PI is unverified.",
+      "personnelUrl": "https://greiner.physics.harvard.edu/people/mgreiner.html",
+      "researchFocus": "To support quantum simulation and measurement of entanglement entropy to understand quantum many-body systems.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF6759",
+    "awardTitle": "Jiun-Haw Chu, Moore Fellow in Materials Synthesis",
+    "awardDate": "2017-10",
+    "amountUSD": 1200000,
+    "termMonths": 36,
+    "recipientInstitution": "University of Washington, Department of Physics",
+    "recipientOrganization": "University of Washington",
+    "recipientHostId": "washington",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF6759",
+    "epiqsEvidence": {
+      "personnel": "Jiun-Haw Chu",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF6759",
+      "researchFocus": "In support of the materials synthesis and characterization laboratory of Dr. Jiun-Haw Chu, which will target the discovery and investigations of atomically thin and layered quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF6402",
+    "awardTitle": "Fostering Materials Synthesis Community through a Substrate-on-Demand Program",
+    "awardDate": "2017-08",
+    "amountUSD": 732482,
+    "termMonths": 36,
+    "recipientInstitution": "Rutgers University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF6402",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Sang-Wook Cheong directs the related center. A PI appointment for this award is unverified.",
+      "personnelUrl": "https://cqms.rutgers.edu/",
+      "researchFocus": "In support of a \"substrate-on-demand\" program, which will accelerate discovery by providing researchers in the quantum materials community with custom-designed substrates for thin-film growth of novel quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF4534.01",
+    "awardTitle": "Jak Chakhalian Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2016-07",
+    "amountUSD": 1874453,
+    "termMonths": 40,
+    "recipientInstitution": "Rutgers University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4534.01",
+    "epiqsEvidence": {
+      "personnel": "Jak Chakhalian",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4534.01",
+      "researchFocus": "In support of novel approaches to the synthesis of artificial quantum materials and investigations of novel phenomena away from equilibrium in these materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF5307",
+    "awardTitle": "Controlling Novel and Emergent States of Matter in Complex Oxide Superlattices",
+    "awardDate": "2016-06",
+    "amountUSD": 1000000,
+    "termMonths": 36,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF5307",
+    "epiqsEvidence": {
+      "personnel": "Lane Martin; Ramamoorthy Ramesh",
+      "role": "Researcher(s) named in evaluation",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of leading-edge research to create and control novel, emergent states of matter in complex oxide superlattices.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 6,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF5306",
+    "awardTitle": "Discerning the Nature of the Pseudogap Phase in Superconductors",
+    "awardDate": "2016-06",
+    "amountUSD": 625000,
+    "termMonths": 36,
+    "recipientInstitution": "Université de Sherbrooke, Département de physique",
+    "recipientOrganization": "Université de Sherbrooke",
+    "recipientHostId": null,
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF5306",
+    "epiqsEvidence": {
+      "personnel": "Louis Taillefer",
+      "role": "Researcher(s) named in evaluation",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of electronic transport measurements on cuprate superconductors in extremely high magnetic fields and high pressures, aimed at resolving the physical origin of the \"pseudogap\" phase.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF5305",
+    "awardTitle": "Quantum Materials Workshops and Scientist Exchange Program",
+    "awardDate": "2016-05",
+    "amountUSD": 683100,
+    "termMonths": 36,
+    "recipientInstitution": "Institute for Complex Adaptive Matter",
+    "recipientOrganization": "Institute for Complex Adaptive Matter",
+    "recipientHostId": null,
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF5305",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF5305",
+      "researchFocus": "In support of workshops and a scientist exchange program to advance our understanding of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 10,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4858",
+    "awardTitle": "New Forums for Scientific Exchange in The Quantum Materials Community",
+    "awardDate": "2016-02",
+    "amountUSD": 315775,
+    "termMonths": 40,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4858",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4858",
+      "researchFocus": "In support of workshops, faculty convenings, and scientist exchanges on the UC Berkeley campus that strengthen the quantum materials community.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4860",
+    "awardTitle": "An integrated Facility for Investigations of Fermionic and Bosonic Excitations in Quantum Materials",
+    "awardDate": "2015-10",
+    "amountUSD": 1550000,
+    "termMonths": 36,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4860",
+    "epiqsEvidence": {
+      "personnel": "Vidya Madhavan; Peter Abbamonte; Tai-Chang Chiang; James Eckstein",
+      "role": "Researcher(s) named in evaluation",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of an integrated experimental facility for synthesis and investigations of materials using techniques of molecular beam epitaxy (MBE), scanning tunneling microscopy (STM), angle-resolved photoemission spectroscopy (ARPES) and momentum-resolved electron energy-loss spectroscopy (M-EELS).",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 5,
+      "preprints": 2
+    }
+  },
+  {
+    "awardId": "GBMF4859",
+    "awardTitle": "Discovery and Design of Optically Switchable Material States",
+    "awardDate": "2015-10",
+    "amountUSD": 1466004,
+    "termMonths": 36,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4859",
+    "epiqsEvidence": {
+      "personnel": "Alessandra Lanzara",
+      "role": "Researcher(s) named in evaluation",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of leading-edge research to induce novel properties in quantum materials using light and to probe the time-dependent material states using angle- and spin-resolved photoemission spectroscopy.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 8,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4838",
+    "awardTitle": "Novel Instrument for Synthesis and In-Situ Characterization of Quantum Materials",
+    "awardDate": "2015-10",
+    "amountUSD": 2185000,
+    "termMonths": 36,
+    "recipientInstitution": "New York University, Department of Physics",
+    "recipientOrganization": "New York University",
+    "recipientHostId": "nyu",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4838",
+    "epiqsEvidence": {
+      "personnel": "Andrew Kent; Andrew Wray",
+      "role": "PI and co-PI identified",
+      "personnelNote": "Andrew Kent is PI and Andrew Wray is co-PI. Davood Shahrjerdi and Paul Chaikin also participated.",
+      "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=nyu-scientists-receive-%242-million-moore-foundation-grant-for-atom-by-atom-engineering",
+      "researchFocus": "In support of the construction of a novel thin film deposition, surface preparation and analysis system to advance the understanding of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4779",
+    "awardTitle": "Novel instrument for investigations of materials by ultrafast photoemission spectroscopy",
+    "awardDate": "2015-03",
+    "amountUSD": 1540000,
+    "termMonths": 36,
+    "recipientInstitution": "University of British Columbia, Department of Physics & Astronomy",
+    "recipientOrganization": "University of British Columbia",
+    "recipientHostId": null,
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4779",
+    "epiqsEvidence": {
+      "personnel": "Andrea Damascelli; David Jones",
+      "role": "Named project team",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://qmlab.ubc.ca/facilities/ubc-moore-centre-for-ultrafast-quantum-matter/",
+      "researchFocus": "In support of the construction of a system for investigations of materials using ultrafast angle-resolved photoemission spectroscopy, coupled with a novel tunable extreme-ultraviolet laser source.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4630",
+    "awardTitle": "Development of a Novel Spectrometer for Studying Materials Using X-ray Scattering",
+    "awardDate": "2015-01",
+    "amountUSD": 2400000,
+    "termMonths": 60,
+    "recipientInstitution": "Lawrence Berkeley National Laboratory",
+    "recipientOrganization": "Lawrence Berkeley National Laboratory",
+    "recipientHostId": "lbnl",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4630",
+    "epiqsEvidence": {
+      "personnel": "Zahid Hussain; Roger Falcone",
+      "role": "PI and co-PI identified",
+      "personnelNote": "Zahid Hussain is PI and Roger Falcone is co-PI.",
+      "personnelUrl": "https://als.lbl.gov/moore-foundation-funds-als-researchers-for-promising-new-technique-for-studying-materials/",
+      "researchFocus": "In support of research targeting the development of novel x-ray scattering instrumentation for probing quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4545",
+    "awardTitle": "Tony Heinz Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4545",
+    "epiqsEvidence": {
+      "personnel": "Tony Heinz",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4545",
+      "researchFocus": "In support of leading-edge research to discover materials with new functionality by exploiting atomically-thin 2D-materials combined as heterostructures and layered materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4544",
+    "awardTitle": "J.C. Séamus Davis Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Cornell University, Laboratory of Atomic and Solid State Physics",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4544",
+    "epiqsEvidence": {
+      "personnel": "J.C. Séamus Davis",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4544",
+      "researchFocus": "In support of the development of novel techniques to investigate neutral quantum fluids and the visualization of the atomic-scale electronic structure of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4532",
+    "awardTitle": "Collin Broholm Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Johns Hopkins University, Department of Physics and Astronomy",
+    "recipientOrganization": "Johns Hopkins University",
+    "recipientHostId": "johns-hopkins",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4532",
+    "epiqsEvidence": {
+      "personnel": "Collin Broholm",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4532",
+      "researchFocus": "In support of leading-edge research to develop time-resolved neutron scattering as a probe of quantum materials far from equilibrium.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4543",
+    "awardTitle": "Philip Kim Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4543",
+    "epiqsEvidence": {
+      "personnel": "Philip Kim",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4543",
+      "researchFocus": "In support of leading-edge research to build novel multi-component quantum materials (heterostructures) and to search for exotic quantum phenomena, primarily at the interface between dissimilar materials of such structures.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4531",
+    "awardTitle": "Amir Yacoby Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4531",
+    "epiqsEvidence": {
+      "personnel": "Amir Yacoby",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4531",
+      "researchFocus": "To support the development of new experimental approaches for exploring the effects of spin frustration in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4536",
+    "awardTitle": "Jennifer Hoffman Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4536",
+    "epiqsEvidence": {
+      "personnel": "Jennifer Hoffman",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4536",
+      "researchFocus": "In support of synthesis, imaging, and manipulation of novel types of artificial quantum materials, aimed at creating novel superconducting phases and functionalities.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4533",
+    "awardTitle": "Dimitri Basov Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1223021,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, San Diego Department of Physics",
+    "recipientOrganization": "University of California San Diego",
+    "recipientHostId": "ucsd",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4533",
+    "epiqsEvidence": {
+      "personnel": "Dimitri Basov",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4533",
+      "researchFocus": "In support of leading-edge research that uses light to modify and ultimately control the properties of strongly correlated electron materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4538",
+    "awardTitle": "Margaret Murnane Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Colorado at Boulder, Department of Physics",
+    "recipientOrganization": "University of Colorado Boulder",
+    "recipientHostId": "colorado",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4538",
+    "epiqsEvidence": {
+      "personnel": "Margaret Murnane",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4538",
+      "researchFocus": "In support of leading-edge research to develop novel soft x-ray sources and methods to study quantum materials with high spatial and temporal resolution and with chemical specificity.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 10,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4542",
+    "awardTitle": "Peter Abbamonte Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4542",
+    "epiqsEvidence": {
+      "personnel": "Peter Abbamonte",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4542",
+      "researchFocus": "In support of leading-edge research to develop an electron scattering instrument to study the low-energy bosonic excitations thought to play an important role in the emergence of novel phenomena in quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4534",
+    "awardTitle": "Jak Chakhalian Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 105547,
+    "termMonths": 60,
+    "recipientInstitution": "University of Arkansas, Department of Physics",
+    "recipientOrganization": "University of Arkansas",
+    "recipientHostId": "arkansas",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4534",
+    "epiqsEvidence": {
+      "personnel": "Jak Chakhalian",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4534",
+      "researchFocus": "In support of novel approaches to the synthesis of artificial quantum materials and investigations of novel phenomena away from equilibrium in these materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 5,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4540",
+    "awardTitle": "Nuh Gedik Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4540",
+    "epiqsEvidence": {
+      "personnel": "Nuh Gedik",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4540",
+      "researchFocus": "In support of leading-edge research to control the properties of quantum materials using light and to probe the time-dependent material states using photoemission spectroscopy and electron diffraction.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 4,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4541",
+    "awardTitle": "Pablo Jarillo-Herrero Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4541",
+    "epiqsEvidence": {
+      "personnel": "Pablo Jarillo-Herrero",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4541",
+      "researchFocus": "In support of leading-edge research to develop novel fabrication and characterization methods for probing heterostructures in which topology, geometry, and/or strong electronic correlation are expected to produce exotic quantum phenomena.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4537",
+    "awardTitle": "Joseph Orenstein Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4537",
+    "epiqsEvidence": {
+      "personnel": "Joseph Orenstein",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4537",
+      "researchFocus": "In support of leading-edge research to develop new experimental approaches to studying quantum materials with terahertz spectroscopy.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 18,
+      "preprints": 5
+    }
+  },
+  {
+    "awardId": "GBMF4529",
+    "awardTitle": "Aharon Kapitulnik Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4529",
+    "epiqsEvidence": {
+      "personnel": "Aharon Kapitulnik",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4529",
+      "researchFocus": "In support of discovery-driven research on strongly correlated electron systems and the development of new experimental tools for investigations of complex materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF4546",
+    "awardTitle": "Zhi-Xun Shen Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4546",
+    "epiqsEvidence": {
+      "personnel": "Zhi-Xun Shen",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4546",
+      "researchFocus": "To support the development and implementation of novel photoelectron spectroscopy and microwave impedance microscopy tools for investigations of complex materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 4,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4547",
+    "awardTitle": "M. Zahid Hasan Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4547",
+    "epiqsEvidence": {
+      "personnel": "M. Zahid Hasan",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4547",
+      "researchFocus": "In support of leading-edge research to develop novel methods to fabricate, characterize, and control quantum materials at nanometer length scales.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 35,
+      "preprints": 1
+    }
+  },
+  {
+    "awardId": "GBMF4530",
+    "awardTitle": "Ali Yazdani Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4530",
+    "epiqsEvidence": {
+      "personnel": "Ali Yazdani",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4530",
+      "researchFocus": "To support investigations of the electronic properties of quantum materials by directly visualizing electronic wavefunctions, using scanning probe and spectroscopic techniques.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 6,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4535",
+    "awardTitle": "Jason Petta Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1980000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4535",
+    "epiqsEvidence": {
+      "personnel": "Jason Petta",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4535",
+      "researchFocus": "To support investigations of the emergent electronic properties in hybrid and nano-engineered artificial quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4539",
+    "awardTitle": "Nai Phuan Ong Experimental Investigator in Quantum Materials Award",
+    "awardDate": "2014-11",
+    "amountUSD": 1800000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Physics",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Experimental investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4539",
+    "epiqsEvidence": {
+      "personnel": "Nai Phuan Ong",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4539",
+      "researchFocus": "To support investigations of Berry-curvature physics in various classes of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 4,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4474",
+    "awardTitle": "Increasing scientific impact through joint GBMF and CIFAR meetings.",
+    "awardDate": "2014-10",
+    "amountUSD": 846456,
+    "termMonths": 39,
+    "recipientInstitution": "Canadian Institute for Advanced Research",
+    "recipientOrganization": "CIFAR",
+    "recipientHostId": null,
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4474",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4474",
+      "researchFocus": "In support of a partnership between the Canadian Institute for Advance Research and the Science Program of the Gordon and Betty Moore foundation to plan and execute a series of workshops and convening scientists on topics related to areas of interest to the Emergent Phenomena in Quantum Systems Initiative and the Marine Microbiology Initiative.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4411",
+    "awardTitle": "Paul Canfield Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1870000,
+    "termMonths": 60,
+    "recipientInstitution": "Iowa State University, Department of Physics & Astronomy",
+    "recipientOrganization": "Iowa State University",
+    "recipientHostId": "iowa-state",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4411",
+    "epiqsEvidence": {
+      "personnel": "Paul Canfield",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4411",
+      "researchFocus": "In support of research targeting discovery of new materials exhibiting unconventional superconductivity and quantum critical behavior.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4414",
+    "awardTitle": "Ian Fisher Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4414",
+    "epiqsEvidence": {
+      "personnel": "Ian Fisher",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4414",
+      "researchFocus": "In support of research targeting synthesis and investigations of novel materials exhibiting exotic types of electronic self-organization, particularly electronic nematic and charge density wave orders.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4417",
+    "awardTitle": "Emilia Morosan Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1650000,
+    "termMonths": 60,
+    "recipientInstitution": "Rice University, Department of Physics and Astronomy",
+    "recipientOrganization": "Rice University",
+    "recipientHostId": "rice",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4417",
+    "epiqsEvidence": {
+      "personnel": "Emilia Morosan",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4417",
+      "researchFocus": "In support of research targeting discovery of new materials that enhance our understanding of magnetism, unconventional superconductivity, and the interplay between these phenomena.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4412",
+    "awardTitle": "Robert Cava Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1900000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Chemistry",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4412",
+    "epiqsEvidence": {
+      "personnel": "Robert Cava",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4412",
+      "researchFocus": "In support of research targeting discovery of novel superconductors and development of novel methods for synthesis of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 4,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4413",
+    "awardTitle": "Sang-Wook Cheong Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1870000,
+    "termMonths": 60,
+    "recipientInstitution": "Rutgers University, Center for Emergent Materials, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4413",
+    "epiqsEvidence": {
+      "personnel": "Sang-Wook Cheong",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4413",
+      "researchFocus": "In support of research targeting discovery of new materials exhibiting mesoscopic topological charge, spin, and/or lattice structure.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4418",
+    "awardTitle": "Seongshik Oh Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1650000,
+    "termMonths": 60,
+    "recipientInstitution": "Rutgers University, Center for Emergent Materials, Department of Physics and Astronomy",
+    "recipientOrganization": "Rutgers University–New Brunswick",
+    "recipientHostId": "rutgers",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4418",
+    "epiqsEvidence": {
+      "personnel": "Seongshik Oh",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4418",
+      "researchFocus": "In support of research targeting discovery of new materials exhibiting emergent phenomena such as unconventional superconductivity and anomalous quantum hall effect.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4420",
+    "awardTitle": "Loren Pfeiffer and Mansour Shayegan Materials Synthesis Investigator Awards",
+    "awardDate": "2014-08",
+    "amountUSD": 4180000,
+    "termMonths": 60,
+    "recipientInstitution": "Princeton University, Department of Electrical Engineering",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4420",
+    "epiqsEvidence": {
+      "personnel": "Loren Pfeiffer; Mansour Shayegan",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4420",
+      "researchFocus": "In support of research targeting synthesis and characterization of new materials exhibiting novel electronic and/or magnetic properties.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4416",
+    "awardTitle": "David Mandrus Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1700000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Tennessee, Department of Materials Science and Engineering",
+    "recipientOrganization": "University of Tennessee Knoxville",
+    "recipientHostId": "tennessee",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4416",
+    "epiqsEvidence": {
+      "personnel": "David Mandrus",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4416",
+      "researchFocus": "In support of research aimed at design and discovery of new layered chalcogenides with active spin degrees of freedom and novel chiral ferromagnets.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4415",
+    "awardTitle": "Harold Hwang Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1870000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4415",
+    "epiqsEvidence": {
+      "personnel": "Harold Hwang",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4415",
+      "researchFocus": "In support of research targeting the synthesis and discovery of new emergent phenomena arising at the interface between quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4419",
+    "awardTitle": "Johnpierre Paglione Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 1650000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Maryland, Department of Physics",
+    "recipientOrganization": "University of Maryland",
+    "recipientHostId": "maryland",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4419",
+    "epiqsEvidence": {
+      "personnel": "Johnpierre Paglione",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4419",
+      "researchFocus": "In support of research aimed at discovering novel quantum materials through a combination of exploratory synthesis, high-throughput semi-automated synthesis, and data mining.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 5,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4410",
+    "awardTitle": "Ivan Bozovic Materials Synthesis Investigator Award",
+    "awardDate": "2014-08",
+    "amountUSD": 2088150,
+    "termMonths": 60,
+    "recipientInstitution": "Yale University, Department of Applied Physics",
+    "recipientOrganization": "Yale University",
+    "recipientHostId": "yale",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4410",
+    "epiqsEvidence": {
+      "personnel": "Ivan Bozovic",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4410",
+      "researchFocus": "In support of research aimed at deciphering the mechanism of high-temperature superconductivity and discovering new superconductors through synthesis of novel heterostructures using atomic-layer-by-layer molecular beam epitaxy.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4374",
+    "awardTitle": "James Analytis, Moore Fellow in Materials Synthesis",
+    "awardDate": "2014-06",
+    "amountUSD": 1594455,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4374",
+    "epiqsEvidence": {
+      "personnel": "James Analytis",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4374",
+      "researchFocus": "In support of the materials synthesis and characterization laboratory of Dr. James Analytis, which will target the discovery, development and advanced characterization of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 3,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4302",
+    "awardTitle": "Moore Scholars in Theory of Quantum Materials",
+    "awardDate": "2014-04",
+    "amountUSD": 1522000,
+    "termMonths": 60,
+    "recipientInstitution": "Stanford University, Department of Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4302",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Steven Kivelson is named in the evaluation for this center. The source does not designate the PI.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of the Moore Postdoctoral and Visiting Scholars in Theory of Quantum Materials program at Stanford University.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 27,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4305",
+    "awardTitle": "Moore Scholars in Theory of Quantum Materials",
+    "awardDate": "2014-04",
+    "amountUSD": 1529000,
+    "termMonths": 60,
+    "recipientInstitution": "University of Illinois at Urbana-Champaign, Department of Physics and Institute for Condensed Matter Theory",
+    "recipientOrganization": "University of Illinois Urbana-Champaign",
+    "recipientHostId": "illinois",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4305",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Eduardo Fradkin; Taylor Hughes; Shinsei Ryu is named in the evaluation for this center. The source does not designate the PI.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at the University of Illinois.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 27,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4303",
+    "awardTitle": "Moore Scholars in Theory of Quantum Materials",
+    "awardDate": "2014-04",
+    "amountUSD": 1493196,
+    "termMonths": 60,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4303",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Liang Fu; Leonid Levitov; Todadri Senthil is named in the evaluation for this center. The source does not designate the PI.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of the Moore Postdoctoral and Visiting Scholars in Theory of Quantum Materials program.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4306",
+    "awardTitle": "Moore Scholars in Theory of Quantum Materials",
+    "awardDate": "2014-04",
+    "amountUSD": 931000,
+    "termMonths": 60,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4306",
+    "epiqsEvidence": {
+      "personnel": "Unverified",
+      "role": "Related person identified",
+      "personnelNote": "Eugene Demler; Subir Sachdev is named in the evaluation for this center. The source does not designate the PI.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at Harvard University.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 2,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4307",
+    "awardTitle": "Moore Scholars in Theory of Quantum Materials",
+    "awardDate": "2014-04",
+    "amountUSD": 1012000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Berkeley Department of Physics",
+    "recipientOrganization": "University of California Berkeley",
+    "recipientHostId": "berkeley",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4307",
+    "epiqsEvidence": {
+      "personnel": "Joel E. Moore",
+      "role": "Confirmed PI",
+      "personnelNote": "The department identifies Joel E. Moore as the founding PI for the initial five-year phase.",
+      "personnelUrl": "https://physics.berkeley.edu/sites/default/files/mag_2020_final-compressed_more.pdf#page=8",
+      "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at University of California, Berkeley.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF4304",
+    "awardTitle": "Moore Scholars in Theory of Quantum Materials",
+    "awardDate": "2014-04",
+    "amountUSD": 1536000,
+    "termMonths": 60,
+    "recipientInstitution": "University of California, Santa Barbara Kavli Institute for Theoretical Physics",
+    "recipientOrganization": "University of California Santa Barbara",
+    "recipientHostId": "ucsb",
+    "portfolio": "Theory centers & scholars",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF4304",
+    "epiqsEvidence": {
+      "personnel": "Leon Balents",
+      "role": "Confirmed PI",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://news.ucsb.edu/2014/014038/funding-boosts-quantum-materials-theory-research",
+      "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at University of California, Santa Barbara.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF3850",
+    "awardTitle": "A novel hybrid system for synthesis and study of quantum materials",
+    "awardDate": "2013-11",
+    "amountUSD": 4130000,
+    "termMonths": 36,
+    "recipientInstitution": "Cornell University, Department of Materials Science and Engineering",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF3850",
+    "epiqsEvidence": {
+      "personnel": "Darrell Schlom; Kyle Shen; J. C. Séamus Davis",
+      "role": "Researcher(s) named in evaluation",
+      "personnelNote": "See the linked source for the role.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of the construction of a first-of-a-kind hybrid system for synthesis and investigation of novel oxide-based quantum materials, using the techniques of molecular beam epitaxy (MBE), angle-resolved photoelectron spectroscopy (ARPES), and spectroscopic imaging scanning tunneling spectroscopy (SI-STM).",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 23,
+      "preprints": 3
+    }
+  },
+  {
+    "awardId": "GBMF3848",
+    "awardTitle": "Joseph Checkelsky, Moore Fellow in Materials Synthesis",
+    "awardDate": "2013-08",
+    "amountUSD": 1500000,
+    "termMonths": 36,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF3848",
+    "epiqsEvidence": {
+      "personnel": "Joseph Checkelsky",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF3848",
+      "researchFocus": "In support of the material synthesis laboratory of Dr. Joe Checkelsky which will target the synthesis, discovery, development, and control of emergent electronic materials in both single-crystal and thin-film forms.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 6,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF3795",
+    "awardTitle": "Measuring Quantum Entanglement Entropy in Synthetic Quantum Matter",
+    "awardDate": "2013-06",
+    "amountUSD": 1508000,
+    "termMonths": 48,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Research tools & projects",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF3795",
+    "epiqsEvidence": {
+      "personnel": "Markus Greiner",
+      "role": "Researcher(s) named in evaluation",
+      "personnelNote": "The expert evaluation connects the entanglement measurement project to the Greiner group.",
+      "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+      "researchFocus": "In support of the first experimental measurements of quantum entanglement in many-body systems, using manipulation of ultracold atoms in optical lattices.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 1,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14261",
+    "awardTitle": "Developing a Decadal Report in Quantum Materials—Phase One",
+    "awardDate": "2026-10",
+    "amountUSD": 650000,
+    "termMonths": 18,
+    "recipientInstitution": "National Academy of Sciences",
+    "recipientOrganization": "National Academy of Sciences",
+    "recipientHostId": null,
+    "portfolio": "Community, training & coordination",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14261",
+    "epiqsEvidence": {
+      "personnel": "Not identified",
+      "role": "Institution named",
+      "personnelNote": "A named PI could not be verified for this award.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14261",
+      "researchFocus": "To lay the groundwork for a decadal report focused on the field of quantum materials.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14617",
+    "awardTitle": "Harold Hwang Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Stanford University, Department of Applied Physics",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14617",
+    "epiqsEvidence": {
+      "personnel": "Harold Hwang",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14617",
+      "researchFocus": "In support of exploratory synthesis of tunable oxide heterostructures and studies of emergent phenomena in triangular lattices.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14614",
+    "awardTitle": "Cong Su Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Yale University, Department of Materials Science",
+    "recipientOrganization": "Yale University",
+    "recipientHostId": "yale",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14614",
+    "epiqsEvidence": {
+      "personnel": "Cong Su",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14614",
+      "researchFocus": "To support scientific research to establish photoexcitation as a fundamental synthesis control knob to create macroscopic, ultra-pure two-dimensional quantum materials and custom Hamiltonians.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14615",
+    "awardTitle": "Darrell Schlom Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Cornell University, Department of Materials Science and Engineering",
+    "recipientOrganization": "Cornell University",
+    "recipientHostId": "cornell",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14615",
+    "epiqsEvidence": {
+      "personnel": "Darrell Schlom",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14615",
+      "researchFocus": "In support of exploratory synthesis of novel thin-film materials for high-temperature superconductivity.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14616",
+    "awardTitle": "Fang Liu Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Stanford University, Department of Chemistry",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14616",
+    "epiqsEvidence": {
+      "personnel": "Fang Liu",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14616",
+      "researchFocus": "In support of scientific research to create and control low-dimensional quantum materials through chemical synthesis and structural design.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14618",
+    "awardTitle": "Joseph Checkelsky Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+    "recipientOrganization": "Massachusetts Institute of Technology",
+    "recipientHostId": "mit",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14618",
+    "epiqsEvidence": {
+      "personnel": "Joseph Checkelsky",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14618",
+      "researchFocus": "In support of the synthesis of new incommensurate crystal architectures to realize emergent behavior through lattice and superlattice design.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14619",
+    "awardTitle": "Julia Mundy Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Harvard University, Department of Physics",
+    "recipientOrganization": "Harvard University",
+    "recipientHostId": "harvard",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14619",
+    "epiqsEvidence": {
+      "personnel": "Julia Mundy",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14619",
+      "researchFocus": "In support of exploratory synthesis of novel complex oxide quantum materials and studies of emergent phenomena in heterostructures made with oxides and metal-organic frameworks.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14620",
+    "awardTitle": "Leslie Schoop Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Princeton University, Department of Chemistry",
+    "recipientOrganization": "Princeton University",
+    "recipientHostId": "princeton",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14620",
+    "epiqsEvidence": {
+      "personnel": "Leslie Schoop",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14620",
+      "researchFocus": "In support of a novel, kinetically controlled synthesis paradigm for quantum materials, in which gentle low-temperature chemistry provides access to metastable, symmetry-broken, and hybrid quantum materials that conventional high-temperature synthesis cannot reach.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14621",
+    "awardTitle": "Michael Ziebel, Moore Fellow in Materials Synthesis",
+    "awardDate": "2026-10",
+    "amountUSD": 1300000,
+    "termMonths": 72,
+    "recipientInstitution": "Stanford University, Department of Chemistry",
+    "recipientOrganization": "Stanford University",
+    "recipientHostId": "stanford",
+    "portfolio": "Materials synthesis fellows",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14621",
+    "epiqsEvidence": {
+      "personnel": "Michael Ziebel",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14621",
+      "researchFocus": "In support of the synthesis of low-dimensional rare-earth intermetallics, two-dimensional frustrated magnetic insulators, and hybrid metal–molecule materials as platforms for exploring correlated electron physics.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14622",
+    "awardTitle": "Stephen Wilson Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "University of California, Santa Barbara, Materials Department",
+    "recipientOrganization": "University of California, Santa Barbara",
+    "recipientHostId": "ucsb",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14622",
+    "epiqsEvidence": {
+      "personnel": "Stephen Wilson",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14622",
+      "researchFocus": "In support of scientific research to synthesize novel intermetallic compounds and quantum nitrides that exhibit new types of unconventional electronic states.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  },
+  {
+    "awardId": "GBMF14623",
+    "awardTitle": "Xavier Roy Quantum Materials Synthesis Investigator Award",
+    "awardDate": "2026-10",
+    "amountUSD": 1800000,
+    "termMonths": 72,
+    "recipientInstitution": "Columbia University, Department of Chemistry",
+    "recipientOrganization": "Columbia University",
+    "recipientHostId": "columbia",
+    "portfolio": "Materials synthesis investigators",
+    "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14623",
+    "epiqsEvidence": {
+      "personnel": "Xavier Roy",
+      "role": "Named awardee",
+      "personnelNote": "The award title names this researcher.",
+      "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14623",
+      "researchFocus": "In support of an exploratory synthesis program aimed at harnessing quantum fluctuations as a design variable for realizing emergent phases of matter.",
+      "priority": false
+    },
+    "publicationCounts": {
+      "published": 0,
+      "preprints": 0
+    }
+  }
+]

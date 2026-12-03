@@ -6,6 +6,22 @@ import csv,json
 ROOT=Path(__file__).resolve().parent
 read=lambda name:json.loads((ROOT/'data'/f'{name}.json').read_text())
 payload={key:read(name) for key,name in [('institutions','institutions'),('hostData','hosts'),('funding','funding'),('geography','states')]}
+# The two views use the same awards and exact-ID acknowledgment links.
+evidence=read('epiqs-evidence')
+directory=[]
+payload['epiqsCounts']={}
+for award in payload['funding']['awards']:
+ if award.get('program') != 'EPiQS':
+  continue
+ grant=award['awardId']
+ links=evidence['links'].get(grant,[])
+ published=sum(evidence['works'][item['work']]['status']=='Published paper' for item in links)
+ counts={'published':published,'preprints':len(links)-published}
+ payload['epiqsCounts'][grant]=counts
+ fields=['awardId','awardTitle','awardDate','amountUSD','termMonths','recipientInstitution',
+         'recipientOrganization','recipientHostId','portfolio','officialUrl','epiqsEvidence']
+ directory.append({**{field:award[field] for field in fields},'publicationCounts':counts})
+(ROOT/'data'/'epiqs-grants.json').write_text(json.dumps(directory,ensure_ascii=False,indent=2)+'\n')
 (ROOT/'data'/'bundle.js').write_text('window.QMAP_DATA='+json.dumps(payload,ensure_ascii=False,separators=(',',':'))+';\n')
 hosts={h['id']:h['displayName'] for h in payload['hostData']['hosts']}
 def grant_type(a):

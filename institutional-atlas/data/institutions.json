@@ -897,7 +897,7 @@
       "country": "United States",
       "funder": "Gordon and Betty Moore Foundation",
       "startYear": 2013,
-      "status": "2025 ten-year extension; 2026 theory-center continuation grants published; new investigator competitions underway",
+      "status": "Ten-year extension approved in 2025. The 2026 grant records include theory centers and materials synthesis awards.",
       "focus": "Supports quantum materials investigators, synthesis, theory, tools, training, bridge support and research on research.",
       "materials": "Focuses on emergent behavior, correlated electrons, entanglement, engineered quantum matter and non-equilibrium phenomena.",
       "topics": [
@@ -924,11 +924,11 @@
         {
           "title": "Complete official EPiQS public grant listing",
           "url": "https://www.moore.org/grants?filterProgram=01ddf360-a10f-68a5-8452-ff00002785c8&showAll=true",
-          "evidenceDate": "2026-11-04"
+          "evidenceDate": "2026-12-02"
         }
       ],
-      "notes": "All 135 grants in the initiative-filtered public listing checked 4 November 2026 are included in V2. Types are editorial groupings from official titles and purposes. Full grant amounts are distinct from annual payments and include one mixed-initiative grant.",
-      "checkedDate": "2026-11-04",
+      "notes": "All 146 grants in the initiative-filtered public listing checked 2 December 2026 are included in V2. Types are editorial groupings from official titles and purposes. Full grant amounts are distinct from annual payments and include one mixed-initiative grant.",
+      "checkedDate": "2026-12-02",
       "page": "philanthropy",
       "group": "Moore Foundation",
       "parentId": null,
@@ -15099,6 +15099,6 @@
       "locations": []
     }
   ],
-  "epiqsCheckedDate": "2026-11-04",
+  "epiqsCheckedDate": "2026-12-02",
   "federalCheckedDate": "2026-11-04"
 }

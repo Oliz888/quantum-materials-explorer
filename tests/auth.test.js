@@ -46,12 +46,13 @@ test('blocked storage still permits explicit login in the current page',async()=
   assert.equal(h.context.document.documentElement.dataset.auth,'unlocked');
 });
 test('bootstrap waits for unlock; About and Physics Map do not load publication datasets',async()=>{
-  for(const view of ['materials','about','physics-map','physics-map-v2','institutions','institutional-atlas']){
+  for(const view of ['materials','about','physics-map','physics-map-v2','institutions','institutional-atlas','epiqs-funding']){
     let resolve;const ready=new Promise(r=>resolve=r);const loaded=[];
     const document={body:{dataset:{view}},createElement(){return {};},head:{appendChild(s){loaded.push(s.src);s.onload();}}};
     const task=vm.runInNewContext(fs.readFileSync(path.join(root,'bootstrap.js'),'utf8'),{window:{QMAuth:{ready}},document,console});
     await Promise.resolve();assert.equal(loaded.length,0);resolve();await task;
-    if(view==='institutional-atlas')assert.deepEqual(loaded,['institutional-atlas/data/bundle.js?v=5','institutional-atlas/atlas-core.js?v=6','institutional-atlas/atlas.js?v=6']);
+    if(view==='epiqs-funding')assert.deepEqual(loaded,['institutional-atlas/epiqs.js?v=1']);
+    else if(view==='institutional-atlas')assert.deepEqual(loaded,['institutional-atlas/data/bundle.js?v=6','institutional-atlas/atlas-core.js?v=7','institutional-atlas/atlas.js?v=7']);
     else if(view==='institutions')assert.deepEqual(loaded,['directory-core.js?v=2','directory.js?v=2']);
     else if(view==='about')assert.deepEqual(loaded,['about.js?v=1']);
     else if(view==='physics-map')assert.deepEqual(loaded,['physics-map-readings.js?v=1','physics-map-data.js?v=2','physics-map.js?v=5']);

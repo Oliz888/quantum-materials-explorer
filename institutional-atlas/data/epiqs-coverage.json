@@ -1,11 +1,11 @@
 {
-  "checkedDate": "2026-11-04",
+  "checkedDate": "2026-12-02",
   "sourceUrl": "https://www.moore.org/grants?filterProgram=01ddf360-a10f-68a5-8452-ff00002785c8&showAll=true",
-  "listingSHA256": "776f64e5224a5e6410dbbf04dbbe29f3f18fc1c0a7afb92e84d92e4c2dba7177",
-  "officialListingCount": 135,
-  "detailRecordsChecked": 135,
-  "previousSelectedCount": 42,
-  "newRecordsAdded": 93,
+  "listingSHA256": "494e082c29a760386eef280566ed307cdb1796dcc35ebb5f83f6b96b5f6cae90",
+  "officialListingCount": 146,
+  "detailRecordsChecked": 146,
+  "previousSelectedCount": 135,
+  "newRecordsAdded": 11,
   "grantIds": [
     "GBMF10104",
     "GBMF10215",
@@ -31,6 +31,17 @@
     "GBMF14097",
     "GBMF14251",
     "GBMF14260",
+    "GBMF14261",
+    "GBMF14614",
+    "GBMF14615",
+    "GBMF14616",
+    "GBMF14617",
+    "GBMF14618",
+    "GBMF14619",
+    "GBMF14620",
+    "GBMF14621",
+    "GBMF14622",
+    "GBMF14623",
     "GBMF3795",
     "GBMF3848",
     "GBMF3850",
@@ -145,7 +156,7 @@
   ],
   "missingGrantIds": [],
   "duplicateGrantIds": [],
-  "amountUSD": 196892206,
+  "amountUSD": 215042206,
   "amountMeaning": "Sum of published grant amounts in the EPiQS-filtered listing, including one shared-initiative grant; not EPiQS-only cash spending.",
   "mixedScopeCount": 1,
   "mixedScopeGrantIds": [
@@ -206,8 +217,8 @@
       "amountUSD": 5916500
     },
     "2026": {
-      "count": 14,
-      "amountUSD": 12518288
+      "count": 25,
+      "amountUSD": 30668288
     }
   },
   "byType": {
@@ -216,20 +227,20 @@
       "amountUSD": 3661871
     },
     "Community, training & coordination": {
-      "count": 11,
-      "amountUSD": 6300271
+      "count": 12,
+      "amountUSD": 6950271
     },
     "Experimental investigators": {
       "count": 41,
       "amountUSD": 72003237
     },
     "Materials synthesis fellows": {
-      "count": 8,
-      "amountUSD": 10654455
+      "count": 9,
+      "amountUSD": 11954455
     },
     "Materials synthesis investigators": {
-      "count": 25,
-      "amountUSD": 45851681
+      "count": 34,
+      "amountUSD": 62051681
     },
     "Research on research & evaluation": {
       "count": 1,
@@ -245,10 +256,10 @@
     }
   },
   "mappedHostCount": 30,
-  "unmappedGrantCount": 8,
-  "unmappedRecipientCount": 6,
+  "unmappedGrantCount": 9,
+  "unmappedRecipientCount": 7,
   "classificationMethod": "Eight editorial grant types read from official titles and purposes. Exact official titles are retained. Types organize the portfolio; they are not asserted to be Moore's formal taxonomy.",
-  "completenessBoundary": "All 135 unique grants visible in the official EPiQS initiative-filtered public listing checked 4 November 2026. Excludes unpublished awards and other initiatives, including Experimental Physics Investigators. The public listing may change after this date.",
+  "completenessBoundary": "All 146 unique grants in the public Moore EPiQS listing reviewed on 2 December 2026. Unpublished awards and other initiatives fall outside this snapshot.",
   "unmappedRecipients": [
     {
       "name": "American Chemical Society",
@@ -293,6 +304,15 @@
         "GBMF5306"
       ],
       "reason": "Physics Department named in recipient. Retain in directory/table; no US map point."
+    },
+    {
+      "name": "National Academy of Sciences",
+      "grantIds": [
+        "GBMF14261"
+      ],
+      "reason": "Award to a national report project. No university or laboratory recipient is specified."
     }
-  ]
+  ],
+  "listingDigestBasis": "Archived JSON response from Moore’s EPiQS grant listing API.",
+  "listingApiUrl": "https://www.moore.org/api/Grant/Get?skip=0&take=500&categoryId=01ddf360-a10f-68a5-8452-ff00002785c8"
 }

@@ -1,13 +1,13 @@
 {
-  "version": 4,
-  "retrievalDate": "2026-11-04",
+  "version": 5,
+  "retrievalDate": "2026-12-02",
   "currency": "USD",
   "title": "Quantum materials and related quantum research — source-bounded funding evidence",
   "methodology": {
     "source": "NSF Awards API and official agency, national laboratory and university announcements; Moore Foundation official grant database and initiative-filtered portfolio",
     "sourceDocumentation": "https://resources.research.gov/common/webapi/awardapisearch-v1.htm",
-    "selection": "NSF: 927 records, including all 917 title/abstract matches in the documented 2000–2026 phrase-search collection and 10 earlier verified records outside that boundary. DOE: 143 sourced project phases from named official rosters and center announcements. Moore: all 135 public EPiQS grants in the checked listing; 8 other previously documented federal records retained.",
-    "universe": "1213 distinct records. Complete retrieval applies only to explicit collection boundaries, not all U.S. quantum-materials funding.",
+    "selection": "NSF: 927 records, including all 917 title/abstract matches in the documented 2000–2026 phrase-search collection and 10 earlier verified records outside that boundary. DOE: 143 sourced project phases from named official rosters and center announcements. Moore: all 146 public EPiQS grants in the checked listing; 8 other previously documented federal records retained.",
+    "universe": "1224 distinct records. Complete retrieval applies only to explicit collection boundaries, not all U.S. quantum-materials funding.",
     "aggregation": "Deduplicate by agency-specific record ID. Current NSF cumulative obligations, announced recipient awards, whole-project totals, annual snapshots, ceilings and foundation grants have separate meanings. Known renewal phases share projectKey; otherwise each award is a separate series, not necessarily an independent scientific project. No consortium allocation is inferred.",
     "defaultScope": [
       "quantum-materials"
@@ -30,13 +30,13 @@
       "Whole MRSEC and QIS awards include work beyond quantum materials; the quantum-materials-only amount is not established.",
       "Directory milestones and funding announcements may refer to the same broader development. Timeline event counts are not grant counts or monetary totals.",
       "Private-foundation grants are a separate amount basis from federal obligations. The award month and database term do not establish actual disbursement dates. The EPiQS initiative envelope is not added to individual grants.",
-      "All 135 unique grants visible in the official EPiQS initiative-filtered public listing checked 4 November 2026. Excludes unpublished awards and other initiatives, including Experimental Physics Investigators. The public listing may change after this date.",
+      "All 146 unique grants in the public Moore EPiQS listing reviewed on 2 December 2026. Unpublished awards and other initiatives fall outside this snapshot.",
       "NSF scope and grouped grant types are mostly rule-assisted screening, not a validated taxonomy or a manual review of every award. The exact search manifest states omissions.",
       "DOE roster entries can be award announcements or selections for negotiation; the latter do not establish a finalized award. Missing project amounts remain null, never zero."
     ],
     "recommendedUiLabel": "Funding linked to a host: named recipient, lead, or documented partner",
     "recommendedMissingLabel": "No matching grant documented in this coverage",
-    "retrieval": "Previous federal evidence and its check dates retained; Moore Foundation grants checked 4 November 2026. Award months are not asserted as project-start dates.",
+    "retrieval": "Previous federal evidence and its check dates retained; Moore Foundation grants checked 2 December 2026. Award months are not asserted as project-start dates.",
     "excludedExample": {
       "awardId": "2614298",
       "reason": "The 2026 Harvard MRSEC abstract focuses on soft materials, hydrogels and vesicles, with no explicit quantum-materials research theme; excluded despite Harvard hosting other quantum activity."
@@ -111819,7 +111819,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Johnpierre Paglione is an organizer of the winter school. The grant PI is unverified.",
+        "personnelUrl": "https://fqm.physics.umd.edu/organizers",
+        "researchFocus": "In support of the annual Fundamentals of Quantum Materials Winter School and Workshop (2027-2031), assembling junior members of the quantum materials community for hand-on training and lectures.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf14095",
@@ -111879,7 +111887,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Sang-Wook Cheong directs the related center. A PI appointment for this award is unverified.",
+        "personnelUrl": "https://cqms.rutgers.edu/",
+        "researchFocus": "In support of annual Quantum Materials Synthesis symposia (2026-2030), which will assemble leading experts in quantum materials synthesis to discuss recent progress in the creation of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf14251",
@@ -111943,7 +111959,15 @@
           "checkedDate": "2026-11-04",
           "note": "Postdoctoral bridge-support intermediary. Do not allocate the portfolio grant to individual universities or infer participating laboratory recipients. Headquarters is not a funded research campus."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14251",
+        "researchFocus": "To support talented postdoctoral researchers in the field of quantum materials for an additional year of training.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf14260",
@@ -112002,7 +112026,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Loren Pfeiffer leads a group or facility in this research area. The grant PI is unverified.",
+        "personnelUrl": "https://engineering.princeton.edu/faculty/loren-pfeiffer",
+        "researchFocus": "To support a molecular beam epitaxy facility for the growth of record-mobility gallium arsenide devices, serving as a key materials source for scientists investigating emergent phenomena in two-dimensional electron systems.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf14096",
@@ -112062,7 +112094,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Staša Milojević",
+        "role": "Named project lead",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://news.iu.edu/luddy/live/news/51282-how-do-quantum-breakthroughs-happen-luddy",
+        "researchFocus": "To support a metascience study that builds a comprehensive, multi-source framework and dataset to illuminate the structure, dynamics, and innovation processes shaping quantum materials research.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf14076",
@@ -112122,7 +112162,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14076",
+        "researchFocus": "In support of annual symposia (2026-2028) assembling junior members of the EPiQS grantee community.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8682-01",
@@ -112192,7 +112240,15 @@
       "recipientCity": "Pasadena",
       "recipientState": "California",
       "sourceSHA256": "db868f27d9ab897dd072c7dc16a8c8b8d48f10310f224f326cadff525eef1c21",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8682.01",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8684-01",
@@ -112262,7 +112318,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "d97edfbfadabe72a40d5d8015037c1fe99b26b8ab62afd927dd66c18002f03c6",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8684.01",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8686-01",
@@ -112332,7 +112396,15 @@
       "recipientCity": "Stanford",
       "recipientState": "California",
       "sourceSHA256": "bb18344270445e94cd87f9f3ca3d8d85ad87a726868b665091d4c456781001dd",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Srinivas Raghu led or participated in the preceding award. The appointment for this renewal is unverified.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=experimenting-with-virtual-community-building",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8688-01",
@@ -112402,7 +112474,15 @@
       "recipientCity": "Berkeley",
       "recipientState": "California",
       "sourceSHA256": "c742a551674202978cf7cbbc60b7125a2c13da146dfa22779ca2978a10149937",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Dung-Hai Lee; Ehud Altman led or participated in the preceding award. The appointment for this renewal is unverified.",
+        "personnelUrl": "https://physics.berkeley.edu/sites/default/files/mag_2020_final-compressed_more.pdf#page=8",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8690-01",
@@ -112472,7 +112552,15 @@
       "recipientCity": "Santa Barbara area",
       "recipientState": "California",
       "sourceSHA256": "4440a469afb77ec52606a380f54987990a00ecc1d26d1b695feef30fec7deca4",
-      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding."
+      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8690.01",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8683-01",
@@ -112542,7 +112630,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "c424127e17bb34c45ff1567c1716ef18ea675905615697ebf45008f95c897a2a",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8683.01",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8685-01",
@@ -112612,7 +112708,15 @@
       "recipientCity": "Princeton",
       "recipientState": "New Jersey",
       "sourceSHA256": "2cde94e7db036ceeeb4f420c77de5ce37fc00164bb4726c8cfc1b0dab0ac55c0",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Duncan Haldane; David Huse; Shivaji Sondhi led or participated in the preceding award. The appointment for this renewal is unverified.",
+        "personnelUrl": "https://phy.princeton.edu/news/princeton-quantum-theorists-awarded-moore-foundation-grant-form-emergent-phenomena-quantum",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf8691-01",
@@ -112682,7 +112786,15 @@
       "recipientCity": "Urbana",
       "recipientState": "Illinois",
       "sourceSHA256": "8597689fe8258fea890839bc7a0cf915da538b3441978843be9052ba03d10420",
-      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding."
+      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Taylor Hughes; Smitha Vishveshwara led or participated in the preceding award. The appointment for this renewal is unverified.",
+        "personnelUrl": "https://physics.illinois.edu/news/34786",
+        "researchFocus": "In support of theoretical investigations of emergent phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf12766",
@@ -112758,7 +112870,15 @@
       "recipientCity": "New York",
       "recipientState": "New York",
       "sourceSHA256": "a96b9dbd71ced3982f058ac49aff9802bd3009b69f421bb498c948f966974030",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Aravind Devarakonda",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF12766",
+        "researchFocus": "In support of the laboratory of Dr. Aravind Devarakonda, which will investigate topologically ordered and correlated electronic phases through exploratory synthesis of novel low-dimensional and superlattice materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf12765",
@@ -112818,7 +112938,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Linda Ye",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF12765",
+        "researchFocus": "In support of the laboratory of Dr. Linda Ye, which will target exploratory synthesis of exotic novel magnetic and superconducting materials and development of high-pressure materials synthesis approaches.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf12760",
@@ -112877,7 +113005,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Michael Crommie; Eric Y. Ma; Alp Sipahigil; Feng Wang",
+        "role": "Named project team",
+        "personnelNote": "The laboratory lists the team without naming a lead PI.",
+        "personnelUrl": "https://sites.google.com/berkeley.edu/ma-lab/home",
+        "researchFocus": "To support the development of a novel quantum-limited atomic force microscope with unprecedented force sensitivity and atomic spatial resolution, which will enable new insights into charge order, quantum melting processes, and topologically protected states.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf12761",
@@ -112941,7 +113077,15 @@
           "checkedDate": "2026-11-04",
           "note": "Official grant names INRS but no individual PI or specific center. Relevant materials center spans Varennes and Montreal; do not choose a specific award location without grant-specific evidence."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Fabio Boschini; Eduardo da Silva Neto; Alexander Kemper",
+        "role": "Named project team",
+        "personnelNote": "The laboratory lists the team without naming a lead PI.",
+        "personnelUrl": "https://campuspress.yale.edu/dasilvaneto/news/",
+        "researchFocus": "To support the development of a novel noise-correlation angle-resolved photoemission spectroscopy instrument capable of mapping dynamic electron correlations.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf9615-01",
@@ -113000,7 +113144,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Loren Pfeiffer",
+        "role": "Award linked to individual in paper",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.mdpi.com/2079-4991/14/21/1691",
+        "researchFocus": "To support a molecular beam epitaxy facility for growth of record-mobility gallium arsenide quantum wells, as a key source of materials for scientists specializing in investigations of emergent phenomena in two-dimensional electron systems.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf11918",
@@ -113060,7 +113212,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Edoardo Baldini",
+        "role": "Registered lead investigator",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://api.crossref.org/works/10.37807/gbmf11918",
+        "researchFocus": "In support of symposia assembling junior members of the EPiQS grantee community.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf9062-01",
@@ -113121,7 +113281,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Judy Cha",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9062.01",
+        "researchFocus": "To support scientific research by Dr. Judy Cha, including development of in situ probes for monitoring materials growth by chemical vapor deposition as well as development of scalable fabrication processes for nanostructure-based quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10748",
@@ -113180,7 +113348,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF10748",
+        "researchFocus": "To support the creation of a diverse cohort of physicists in the field of quantum materials and provide professional networking and mentoring opportunities.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf11071",
@@ -113244,7 +113420,15 @@
           "checkedDate": "2026-11-04",
           "note": "Department of Physics and Astronomy named in recipient. Retain in directory/table; no US map point."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ziliang Ye; Andrea Damascelli; Douglas Bonn; Marcel Franz; Sarah Burke",
+        "role": "Named project researcher(s)",
+        "personnelNote": "Ziliang Ye leads the collaboration. The other four researchers are named team members.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "In support of theoretical and experimental investigations of topological superconductivity in twisted two-dimensional cuprate structures.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf11069",
@@ -113303,7 +113487,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Fahad Mahmood",
+        "role": "Named project researcher(s)",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "In support of developing a double angle-resolved photoemission spectroscopy instrument capable of detecting entangled pairs of electrons and revealing the nature of electron correlations in a variety of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf11070",
@@ -113362,7 +113554,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Bogdan Andrei Bernevig; Oskar Vafek",
+        "role": "Named project researcher(s)",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "In support of developing a theoretical model to predict novel fractional topological states at zero magnetic field in twisted bilayer and trilayer graphene systems.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10731",
@@ -113422,7 +113622,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ranga Dias; Ashkan Salamat; Audrey Grockowiak",
+        "role": "Named co-awardees",
+        "personnelNote": "The university names the original joint recipients.",
+        "personnelUrl": "https://www.unlv.edu/news/accomplishments/ashkan-salamat-3",
+        "researchFocus": "In support of discovering new hydrogen-rich high-temperature superconductors, training the next generation of quantum materials experimentalists in a suite of high-pressure techniques, and building strong ties between the high-pressure and quantum materials communities.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10637",
@@ -113498,7 +113706,15 @@
       "recipientCity": "Berkeley",
       "recipientState": "California",
       "sourceSHA256": "58569c7560e091647802b873db0f5b10858c7b9ad5c1c4f5b0e6617ce9c6d6ec",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Kwabena Bediako",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF10637",
+        "researchFocus": "In support of the laboratory of Dr. Kwabena Bediako, which will target exploratory synthesis of new classes of two-dimensional and layered materials hosting novel emergent electronic and magnetic phenomena.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10638",
@@ -113558,7 +113774,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Joseph Falson",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF10638",
+        "researchFocus": "In support of the laboratory of Dr. Joseph Falson, which will pursue synthesis of ultrapure oxides and halides by molecular beam epitaxy.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10277",
@@ -113617,7 +113841,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "James Hone; Cory Dean",
+        "role": "Named project researcher(s)",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "In support of developing new experimental techniques for rapid in-situ tuning of moiré superlattices, by creating van der Waals materials in which the twist angle between the atomic layers can be precisely controlled by external electrical signals.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10436",
@@ -113678,7 +113910,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Eun-Ah Kim",
+        "role": "Award linked to individual in paper",
+        "personnelNote": "The acknowledgment attributes this award to E.-A.K. The author list identifies Eun-Ah Kim.",
+        "personnelUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12993970/",
+        "researchFocus": "To support development of machine learning algorithms for discovery of novel quantum phases of matter in large experimental data sets.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10279",
@@ -113737,7 +113977,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ania Jayich; Andrew Lucas",
+        "role": "Named project researcher(s)",
+        "personnelNote": "The foundation lists both project researchers.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "In support of ultrasensitive spatially resolved measurements of the electrical transport in \"strange metals\" and theoretical frameworks to guide and interpret these measurements.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10215",
@@ -113796,7 +114044,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jenny Hoffman",
+        "role": "Named project researcher(s)",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "To support developing a unique pendulum atomic force microscope to image the local dynamics of quantum fluctuations of emergent quantum states in strongly correlated materials with atomic-scale resolution at very low temperatures.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10276",
@@ -113856,7 +114112,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jing Xia",
+        "role": "Named project researcher(s)",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=flexible-funding-enables-swift-response-to-new-developments-in-quantum-materials",
+        "researchFocus": "To support developing an ultrasensitive terahertz magneto-optical Kerr effect (MOKE) spectrometer to identify and characterize emergent quantum states in strongly correlated materials at very low temperatures.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf10104",
@@ -113916,7 +114180,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Sang-Wook Cheong directs the related center. A PI appointment for this award is unverified.",
+        "personnelUrl": "https://cqms.rutgers.edu/",
+        "researchFocus": "In support of continued operation of the \"substrate-on-demand\" program, which accelerates discovery by providing researchers in the quantum materials community with custom-designed substrates for thin-film growth of novel quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf9616",
@@ -113980,7 +114252,15 @@
           "checkedDate": "2026-11-04",
           "note": "Distributed network and QuantEmX exchange/workshop program. Administrative contact at UC Davis does not allocate the grant to UC Davis or other branches. Moore grantee-detail link redirects to the UC parent; retain exact grant-level recipient."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9616",
+        "researchFocus": "In support of the QuantEmX scientist exchange program and scientific workshops to facilitate new collaborations in the quantum materials community.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf9615",
@@ -114039,7 +114319,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Loren N. Pfeiffer",
+        "role": "Award linked to individual in paper",
+        "personnelNote": "The acknowledgment attributes sample preparation support to L.N.P.",
+        "personnelUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10756197/",
+        "researchFocus": "In support of a molecular beam epitaxy facility for growth of high-mobility gallium arsenide quantum wells, as a key source of materials for the scientific community specializing in investigations of emergent phenomena in two-dimensional electron systems.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf9461",
@@ -114099,7 +114387,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "M. Zahid Hasan",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9461",
+        "researchFocus": "In support of the discovery and characterization of novel topological materials using terahertz spectroscopy coupled with first-principles theory.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9462",
@@ -114159,7 +114455,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Tony Heinz",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9462",
+        "researchFocus": "In support of scientific research aimed at engineering two-dimensional heterostructures to investigate new emergent phenomena arising from strong electron correlations.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9466",
@@ -114219,7 +114523,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Nai-Phuan Ong",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9466",
+        "researchFocus": "In support of experimental research aimed at characterizing emergent phenomena in topological superconductors, quantum spin liquids and magnetic Weyl semimetals.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9469",
@@ -114279,7 +114591,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ali Yazdani",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9469",
+        "researchFocus": "In support of scientific research aimed at harnessing the power of high-resolution scanning tunneling microscopy to directly probe electronic excitations in topological and correlated quantum materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9470",
@@ -114340,7 +114660,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ming Yi",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9470",
+        "researchFocus": "In support of experimental research aimed at developing a suite of perturbative tuning devices coupled with ARPES spectroscopy to characterize the phenomenology in quantum materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9458",
@@ -114400,7 +114728,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Daniel Dessau",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9458",
+        "researchFocus": "In support of investigations of strongly correlated and topological materials using low-temperature angle-resolved photoemission spectroscopy.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9460",
@@ -114461,7 +114797,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "David Goldhaber-Gordon",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9460",
+        "researchFocus": "In support of experimental research aimed at exploring and manipulating emergent topological order in atomically thin materials and heterostructures.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9452",
@@ -114537,7 +114881,15 @@
       "recipientCity": "Urbana",
       "recipientState": "Illinois",
       "sourceSHA256": "f16e04e1067c6ac325883dca205d6bf2f22b196c8513743568485418b1195f39",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Peter Abbamonte",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9452",
+        "researchFocus": "In support of experimental research to explore charge dynamics in quantum materials, such as metals that exhibit strange-metal behavior and superconductors, using electron scattering and spectroscopy techniques.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9457",
@@ -114599,7 +114951,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Séamus Davis",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9457",
+        "researchFocus": "In support of investigations of strongly correlated materials and exotic quantum fluids using scanning tunneling microscopy and spin noise spectroscopy.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9463",
@@ -114675,7 +115035,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "fc047e1599330078725fd598fee98d7a944db78c0c21c825e1efe3c0c472e8fd",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Pablo Jarillo-Herrero",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9463",
+        "researchFocus": "In support of investigations of emergent phenomena arising from electron correlations and topological order in heterostructures of two-dimensional materials assembled with a controlled twist angle between layers.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9459",
@@ -114751,7 +115119,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "996686aa7d8295b98be91d274de3abc83347e53d8698f212749a2cea2a91f960",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Nuh Gedik",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9459",
+        "researchFocus": "In support of experimental research aimed at achieving optical control of topological properties and ordered phases in quantum materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9453",
@@ -114812,7 +115188,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Eva Andrei",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9453",
+        "researchFocus": "In support of experimental investigations of superconductivity and strongly correlated electronic phases in graphene and other atomically thin materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9465",
@@ -114888,7 +115272,15 @@
       "recipientCity": "Urbana",
       "recipientState": "Illinois",
       "sourceSHA256": "0815fbd9bad777d2404e367966e0371fbdce230958cd6eb03a8f37ab2e310603",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Vidya Madhavan",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9465",
+        "researchFocus": "In support of the development of photon- and gated- scanning tunneling microscopy capable of monitoring non-equilibrium electron dynamics and quantum critical phenomena in atomically thin materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9471",
@@ -114948,7 +115340,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Andrea Franchini Young",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9471",
+        "researchFocus": "In support of experimental research aimed at investigating correlated topological phases in atomically thin materials using a suite of nanofabrication, electrical measurement and scanning probe techniques.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9454",
@@ -115009,7 +115409,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Peter Armitage",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9454",
+        "researchFocus": "In support of the development of novel techniques for investigations of emergent properties of quantum materials using linear and nonlinear terahertz spectroscopy.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9455",
@@ -115085,7 +115493,15 @@
       "recipientCity": "New York",
       "recipientState": "New York",
       "sourceSHA256": "704ae3946f44fc0879e626babf02a7e03afc7b53c37a2fd8c99a981c42a4b29a",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Dmitri Basov",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9455",
+        "researchFocus": "In support of scientific research aimed at exploring exotic quantum states in atomically thin materials using a suite of nano-optical experimental techniques.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9456",
@@ -115146,7 +115562,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Collin Broholm",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9456",
+        "researchFocus": "In support of the development and applications of novel neutron scattering techniques for investigations of exotic forms of magnetism in materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9464",
@@ -115222,7 +115646,15 @@
       "recipientCity": "Berkeley",
       "recipientState": "California",
       "sourceSHA256": "a3dec7a86caf06f4b4ff350861ae4e7817a6f3d96031bdf79ad527a301be0a95",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Alessandra Lanzara",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9464",
+        "researchFocus": "In support of the development and applications of a novel real- and momentum-space electron microscope with an unprecedented combination of high energy, momentum and spatial resolutions, and a capability to monitor non-equilibrium electron dynamics.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9467",
@@ -115282,7 +115714,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Joseph Orenstein",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9467",
+        "researchFocus": "In support of investigations of electronic states at interfaces between different topological phases using optical methods.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9468",
@@ -115358,7 +115798,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "4b9c7376b0e650a886a930c7ab847b0c2aadd68c1b7e6d73fa4b5ad635106c96",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Amir Yacoby",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9468",
+        "researchFocus": "To support the development of new techniques for probing quantum materials using scattering of spin waves, and the development of artificial topological superconductors.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9212",
@@ -115418,7 +115866,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Liang Wu; Matteo Mitrano",
+        "role": "Named recipient groups",
+        "personnelNote": "The institutional announcement identifies the Wu and Mitrano groups as joint award recipients.",
+        "personnelUrl": "https://mitrano.physics.harvard.edu/news/moore-foundation-epiqs-grant-awarded",
+        "researchFocus": "In support of annual symposia and other meetings for postdoctoral researchers and graduate students in the field of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf9062",
@@ -115478,7 +115934,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Judy Cha",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9062",
+        "researchFocus": "To support scientific research by Dr. Judy Cha, including development of in situ probes for monitoring materials growth by chemical vapor deposition as well as development of scalable fabrication processes for nanostructure-based quantum materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9063",
@@ -115539,7 +116003,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Cui-Zu Chang",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9063",
+        "researchFocus": "In support of scientific research by Dr. Cui-Zu Chang, improving synthesis methods for high-temperature quantum anomalous Hall (QAH) insulators and QAH/superconductor hybrid structures.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9064",
@@ -115615,7 +116087,15 @@
       "recipientCity": "Princeton",
       "recipientState": "New Jersey",
       "sourceSHA256": "6b62d6762df227e05cd1bf1e85d691058e15d7c0dee19380126cf12332e9b5b1",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Leslie Schoop",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9064",
+        "researchFocus": "In support of scientific research by Dr. Leslie Schoop to explore the synthesis of layered magnetic materials, correlated topological materials, and novel two-dimensional materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9065",
@@ -115691,7 +116171,15 @@
       "recipientCity": "Madison",
       "recipientState": "Wisconsin",
       "sourceSHA256": "722124c2c0d5019cfad7d272e585c311d3cbf9b3f036275ea9f6b6b33fd8b69c",
-      "mappingNote": "Administrative award office, not a research laboratory or center. Attribute funds to the university; any PI/group connection must come from the individual grant or official institutional evidence."
+      "mappingNote": "Administrative award office, not a research laboratory or center. Attribute funds to the university; any PI/group connection must come from the individual grant or official institutional evidence.",
+      "epiqsEvidence": {
+        "personnel": "Chang-Beom Eom",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9065",
+        "researchFocus": "In support of scientific research by Dr. Chang-Beom Eom aiming to control stoichiometry and point defects in complex oxide epitaxial thin film materials and heterostructure interfaces.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9066",
@@ -115767,7 +116255,15 @@
       "recipientCity": "Princeton",
       "recipientState": "New Jersey",
       "sourceSHA256": "dfd0544b35071891ce9a9e78dcbd8fb54affff627933161241391d0374ce353f",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Robert Cava",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9066",
+        "researchFocus": "In support of scientific research by Dr. Robert Cava to explore the \"molecules in metals\" model for magnetic and electronic materials, new superconducting high entropy alloys, and the hydrothermal method for iridate growth.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9067",
@@ -115843,7 +116339,15 @@
       "recipientCity": "Berkeley",
       "recipientState": "California",
       "sourceSHA256": "2353ca28fa6ec3b6f65d5794caabbf9c30ebeed9eac8da27aec09cb62c68680c",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "James Analytis",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9067",
+        "researchFocus": "In support of scientific research by Dr. James Analytis exploring the synthesis of novel materials with electrically or magnetically active properties that arise due to strong quantum interactions and low symmetries.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9068",
@@ -115903,7 +116407,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ian Fisher",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9068",
+        "researchFocus": "In support of scientific research by Dr. Ian Fisher aiming to discover materials and develop tools to elucidate the role of higher-order multipolar order in quantum materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9069",
@@ -115964,7 +116476,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "David Mandrus",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9069",
+        "researchFocus": "In support of scientific research by Dr. David Mandrus on quantum spin liquid materials, the spintronic functionalities of magnetic Weyl semimetals, and tuning magnetic states of materials with electrical currents.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9070",
@@ -116040,7 +116560,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "6576afbaac841c596aca15c8fe76e8951aaf4c5e262fcff9311f8d03a4b85a45",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Joseph Checkelsky",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9070",
+        "researchFocus": "In support of scientific research by Dr. Joseph Checkelsky on realizing \"toy models\" of exotic electronic structure in real materials, namely isolated kagome layers and Lieb and Dice lattices.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9071",
@@ -116116,7 +116644,15 @@
       "recipientCity": "College Park",
       "recipientState": "Maryland",
       "sourceSHA256": "d3d25bc1e9dc6a7dfeeffa7b52eb934b71b4d9d3690bbdde42d9f1dfb948a10c",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Johnpierre Paglione",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9071",
+        "researchFocus": "In support of scientific research by Dr. Johnpierre Paglione aiming to improve the protocols and techniques for synthesizing quantum materials and accelerate materials discovery via machine learning techniques.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9072",
@@ -116176,7 +116712,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Harold Hwang",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9072",
+        "researchFocus": "In support of scientific research by Dr. Harold Hwang, utilizing \"soft chemistry\" approaches for thin-film synthesis of oxide and hybrid quantum materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9073",
@@ -116237,7 +116781,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Darrell Schlom",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9073",
+        "researchFocus": "In support of scientific research by Dr. Darrell Schlom aiming to synthesize odd-parity topological superconductors and higher-temperature multiferroic materials.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf9074",
@@ -116313,7 +116865,15 @@
       "recipientCity": "New Haven",
       "recipientState": "Connecticut",
       "sourceSHA256": "43e624031bea35cc67d7e7cfdf95ac23b6361adf2d1750e51e4c278c90cf64f8",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Ivan Bozovic",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF9074",
+        "researchFocus": "In support of scientific research by Dr. Ivan Bozovic on the synthesis of cuprate superconductors, two-dimensional topological quantum materials, and metal hydrides by atomic-layer-by-layer molecular beam epitaxy.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8682",
@@ -116383,7 +116943,15 @@
       "recipientCity": "Pasadena",
       "recipientState": "California",
       "sourceSHA256": "5a371a355cb80fc65d4c8d5ca91207156a9be12214a45bf06c64ee5ac66cd5d5",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8682",
+        "researchFocus": "Theory of emergent phenomena in quantum materials at Caltech. Moore gives no narrower materials system for this award.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8683",
@@ -116453,7 +117021,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "0980a5da35791a7831e67fcef8f1699ff7dc5002254fbb8913149a097779e6d3",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8683",
+        "researchFocus": "Theory of emergent phenomena in quantum materials at Harvard. The award description gives no narrower materials system.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8685",
@@ -116523,7 +117099,15 @@
       "recipientCity": "Princeton",
       "recipientState": "New Jersey",
       "sourceSHA256": "e4d0034308b179812535326cca8496e83cd604ef577a7c81f9e4605d4c438f29",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Duncan Haldane; David Huse; Shivaji Sondhi",
+        "role": "Named co-awardees",
+        "personnelNote": "Princeton names three awardees without ranking them.",
+        "personnelUrl": "https://phy.princeton.edu/news/princeton-quantum-theorists-awarded-moore-foundation-grant-form-emergent-phenomena-quantum",
+        "researchFocus": "Collective electronic behavior and theoretical approaches to emergent phases of quantum matter.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8686",
@@ -116593,7 +117177,15 @@
       "recipientCity": "Stanford",
       "recipientState": "California",
       "sourceSHA256": "988678d6d6834007f8085d7bc65d8681a391428c1ced8a2cf2db0479877480ba",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Srinivas Raghu",
+        "role": "Confirmed PI",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=experimenting-with-virtual-community-building",
+        "researchFocus": "Theory of emergent phenomena in quantum materials at Stanford.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8690",
@@ -116663,7 +117255,15 @@
       "recipientCity": "Santa Barbara area",
       "recipientState": "California",
       "sourceSHA256": "98ed9c25894aba580851c29c2ffc84291580962669dc195fa4f7edee38ed2744",
-      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding."
+      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8690",
+        "researchFocus": "Theory of emergent phenomena in quantum materials at the Kavli Institute for Theoretical Physics.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8691",
@@ -116733,7 +117333,15 @@
       "recipientCity": "Urbana",
       "recipientState": "Illinois",
       "sourceSHA256": "0eead789c91ac52e8279f72f9479b0e265d95fd9812fcb5abf5f25e1223a106a",
-      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding."
+      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding.",
+      "epiqsEvidence": {
+        "personnel": "Taylor Hughes; Smitha Vishveshwara",
+        "role": "PI and co-PI identified",
+        "personnelNote": "Taylor Hughes is PI and Smitha Vishveshwara is co-PI.",
+        "personnelUrl": "https://physics.illinois.edu/news/34786",
+        "researchFocus": "Topology, strongly correlated matter and nonequilibrium quantum phenomena, including computational methods.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8684",
@@ -116803,7 +117411,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "d43b6981b9f646382017d3f55609f18ac6a494250157db07844ee5724ba5586a",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF8684",
+        "researchFocus": "Theory of emergent phenomena in quantum materials at MIT.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf8688",
@@ -116873,7 +117489,15 @@
       "recipientCity": "Berkeley",
       "recipientState": "California",
       "sourceSHA256": "71e0e1803867d08f0c70d4e9eec81217f327f87a6f3844380e65286d4a2ded06",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Dung-Hai Lee; Ehud Altman",
+        "role": "PI and co-PI identified",
+        "personnelNote": "Dung-Hai Lee is PI and Ehud Altman is co-PI for the phase starting in 2019.",
+        "personnelUrl": "https://physics.berkeley.edu/sites/default/files/mag_2020_final-compressed_more.pdf#page=8",
+        "researchFocus": "Theory of emergent phenomena in quantum materials at the Berkeley center.",
+        "priority": true
+      }
     },
     {
       "recordId": "moore-gbmf4533-01",
@@ -116937,7 +117561,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Dimitri Basov",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4533.01",
+        "researchFocus": "In support of leading-edge research that uses light to modify and ultimately control the properties of strongly correlated electron materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf7481",
@@ -116996,7 +117628,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF7481",
+        "researchFocus": "In support of annual symposia and other meetings and seminars for junior researchers--postdoctoral and graduate students--in the field of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf6760",
@@ -117072,7 +117712,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "765d61b4b6b717f389c849f03a2c50f6b2d396213caa437e91c7f2f1fd82a342",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Julia Mundy",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF6760",
+        "researchFocus": "In support of the laboratory of Dr. Julia Mundy, which will target exploratory synthesis and characterization of metastable complex oxides where the local chemical environment can be tuned at the atomic scale.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf6791",
@@ -117131,7 +117779,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Markus Greiner leads a group or facility in this research area. The grant PI is unverified.",
+        "personnelUrl": "https://greiner.physics.harvard.edu/people/mgreiner.html",
+        "researchFocus": "To support quantum simulation and measurement of entanglement entropy to understand quantum many-body systems.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf6759",
@@ -117191,7 +117847,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jiun-Haw Chu",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF6759",
+        "researchFocus": "In support of the materials synthesis and characterization laboratory of Dr. Jiun-Haw Chu, which will target the discovery and investigations of atomically thin and layered quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf6402",
@@ -117251,7 +117915,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Sang-Wook Cheong directs the related center. A PI appointment for this award is unverified.",
+        "personnelUrl": "https://cqms.rutgers.edu/",
+        "researchFocus": "In support of a \"substrate-on-demand\" program, which will accelerate discovery by providing researchers in the quantum materials community with custom-designed substrates for thin-film growth of novel quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4534-01",
@@ -117312,7 +117984,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jak Chakhalian",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4534.01",
+        "researchFocus": "In support of novel approaches to the synthesis of artificial quantum materials and investigations of novel phenomena away from equilibrium in these materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf5307",
@@ -117371,7 +118051,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Lane Martin; Ramamoorthy Ramesh",
+        "role": "Researcher(s) named in evaluation",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of leading-edge research to create and control novel, emergent states of matter in complex oxide superlattices.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf5306",
@@ -117435,7 +118123,15 @@
           "checkedDate": "2026-11-04",
           "note": "Physics Department named in recipient. Retain in directory/table; no US map point."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Louis Taillefer",
+        "role": "Researcher(s) named in evaluation",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of electronic transport measurements on cuprate superconductors in extremely high magnetic fields and high pressures, aimed at resolving the physical origin of the \"pseudogap\" phase.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf5305",
@@ -117499,7 +118195,15 @@
           "checkedDate": "2026-11-04",
           "note": "Distributed network and QuantEmX exchange/workshop program. Administrative contact at UC Davis does not allocate the grant to UC Davis or other branches. Moore grantee-detail link redirects to the UC parent; retain exact grant-level recipient."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF5305",
+        "researchFocus": "In support of workshops and a scientist exchange program to advance our understanding of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4858",
@@ -117558,7 +118262,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4858",
+        "researchFocus": "In support of workshops, faculty convenings, and scientist exchanges on the UC Berkeley campus that strengthen the quantum materials community.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4860",
@@ -117617,7 +118329,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Vidya Madhavan; Peter Abbamonte; Tai-Chang Chiang; James Eckstein",
+        "role": "Researcher(s) named in evaluation",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of an integrated experimental facility for synthesis and investigations of materials using techniques of molecular beam epitaxy (MBE), scanning tunneling microscopy (STM), angle-resolved photoemission spectroscopy (ARPES) and momentum-resolved electron energy-loss spectroscopy (M-EELS).",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4859",
@@ -117676,7 +118396,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Alessandra Lanzara",
+        "role": "Researcher(s) named in evaluation",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of leading-edge research to induce novel properties in quantum materials using light and to probe the time-dependent material states using angle- and spin-resolved photoemission spectroscopy.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4838",
@@ -117736,7 +118464,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Andrew Kent; Andrew Wray",
+        "role": "PI and co-PI identified",
+        "personnelNote": "Andrew Kent is PI and Andrew Wray is co-PI. Davood Shahrjerdi and Paul Chaikin also participated.",
+        "personnelUrl": "https://www.moore.org/article-detail?newsUrlName=nyu-scientists-receive-%242-million-moore-foundation-grant-for-atom-by-atom-engineering",
+        "researchFocus": "In support of the construction of a novel thin film deposition, surface preparation and analysis system to advance the understanding of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4779",
@@ -117800,7 +118536,15 @@
           "checkedDate": "2026-11-04",
           "note": "Department of Physics and Astronomy named in recipient. Retain in directory/table; no US map point."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Andrea Damascelli; David Jones",
+        "role": "Named project team",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://qmlab.ubc.ca/facilities/ubc-moore-centre-for-ultrafast-quantum-matter/",
+        "researchFocus": "In support of the construction of a system for investigations of materials using ultrafast angle-resolved photoemission spectroscopy, coupled with a novel tunable extreme-ultraviolet laser source.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4630",
@@ -117859,7 +118603,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Zahid Hussain; Roger Falcone",
+        "role": "PI and co-PI identified",
+        "personnelNote": "Zahid Hussain is PI and Roger Falcone is co-PI.",
+        "personnelUrl": "https://als.lbl.gov/moore-foundation-funds-als-researchers-for-promising-new-technique-for-studying-materials/",
+        "researchFocus": "In support of research targeting the development of novel x-ray scattering instrumentation for probing quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4545",
@@ -117919,7 +118671,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Tony Heinz",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4545",
+        "researchFocus": "In support of leading-edge research to discover materials with new functionality by exploiting atomically-thin 2D-materials combined as heterostructures and layered materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4544",
@@ -117981,7 +118741,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "J.C. Séamus Davis",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4544",
+        "researchFocus": "In support of the development of novel techniques to investigate neutral quantum fluids and the visualization of the atomic-scale electronic structure of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4532",
@@ -118042,7 +118810,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Collin Broholm",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4532",
+        "researchFocus": "In support of leading-edge research to develop time-resolved neutron scattering as a probe of quantum materials far from equilibrium.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4543",
@@ -118102,7 +118878,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Philip Kim",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4543",
+        "researchFocus": "In support of leading-edge research to build novel multi-component quantum materials (heterostructures) and to search for exotic quantum phenomena, primarily at the interface between dissimilar materials of such structures.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4531",
@@ -118166,7 +118950,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Amir Yacoby",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4531",
+        "researchFocus": "To support the development of new experimental approaches for exploring the effects of spin frustration in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4536",
@@ -118226,7 +119018,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jennifer Hoffman",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4536",
+        "researchFocus": "In support of synthesis, imaging, and manipulation of novel types of artificial quantum materials, aimed at creating novel superconducting phases and functionalities.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4533",
@@ -118286,7 +119086,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Dimitri Basov",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4533",
+        "researchFocus": "In support of leading-edge research that uses light to modify and ultimately control the properties of strongly correlated electron materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4538",
@@ -118346,7 +119154,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Margaret Murnane",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4538",
+        "researchFocus": "In support of leading-edge research to develop novel soft x-ray sources and methods to study quantum materials with high spatial and temporal resolution and with chemical specificity.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4542",
@@ -118410,7 +119226,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Peter Abbamonte",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4542",
+        "researchFocus": "In support of leading-edge research to develop an electron scattering instrument to study the low-energy bosonic excitations thought to play an important role in the emergence of novel phenomena in quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4534",
@@ -118470,7 +119294,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jak Chakhalian",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4534",
+        "researchFocus": "In support of novel approaches to the synthesis of artificial quantum materials and investigations of novel phenomena away from equilibrium in these materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4540",
@@ -118546,7 +119378,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "0dd9cc13eab4206a3c23aa81bfa4482779ed7fc8863dd2b5d6e8183149bc8535",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Nuh Gedik",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4540",
+        "researchFocus": "In support of leading-edge research to control the properties of quantum materials using light and to probe the time-dependent material states using photoemission spectroscopy and electron diffraction.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4541",
@@ -118610,7 +119450,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Pablo Jarillo-Herrero",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4541",
+        "researchFocus": "In support of leading-edge research to develop novel fabrication and characterization methods for probing heterostructures in which topology, geometry, and/or strong electronic correlation are expected to produce exotic quantum phenomena.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4537",
@@ -118670,7 +119518,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Joseph Orenstein",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4537",
+        "researchFocus": "In support of leading-edge research to develop new experimental approaches to studying quantum materials with terahertz spectroscopy.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4529",
@@ -118730,7 +119586,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Aharon Kapitulnik",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4529",
+        "researchFocus": "In support of discovery-driven research on strongly correlated electron systems and the development of new experimental tools for investigations of complex materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4546",
@@ -118790,7 +119654,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Zhi-Xun Shen",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4546",
+        "researchFocus": "To support the development and implementation of novel photoelectron spectroscopy and microwave impedance microscopy tools for investigations of complex materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4547",
@@ -118850,7 +119722,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "M. Zahid Hasan",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4547",
+        "researchFocus": "In support of leading-edge research to develop novel methods to fabricate, characterize, and control quantum materials at nanometer length scales.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4530",
@@ -118910,7 +119790,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ali Yazdani",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4530",
+        "researchFocus": "To support investigations of the electronic properties of quantum materials by directly visualizing electronic wavefunctions, using scanning probe and spectroscopic techniques.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4535",
@@ -118970,7 +119858,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Jason Petta",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4535",
+        "researchFocus": "To support investigations of the emergent electronic properties in hybrid and nano-engineered artificial quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4539",
@@ -119030,7 +119926,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Nai Phuan Ong",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4539",
+        "researchFocus": "To support investigations of Berry-curvature physics in various classes of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4474",
@@ -119094,7 +119998,15 @@
           "checkedDate": "2026-11-04",
           "note": "Network and meeting partnership; no single university or physical laboratory recipient. Moore explicitly locates CIFAR in Toronto."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4474",
+        "researchFocus": "In support of a partnership between the Canadian Institute for Advance Research and the Science Program of the Gordon and Betty Moore foundation to plan and execute a series of workshops and convening scientists on topics related to areas of interest to the Emergent Phenomena in Quantum Systems Initiative and the Marine Microbiology Initiative.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4411",
@@ -119155,7 +120067,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Paul Canfield",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4411",
+        "researchFocus": "In support of research targeting discovery of new materials exhibiting unconventional superconductivity and quantum critical behavior.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4414",
@@ -119215,7 +120135,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ian Fisher",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4414",
+        "researchFocus": "In support of research targeting synthesis and investigations of novel materials exhibiting exotic types of electronic self-organization, particularly electronic nematic and charge density wave orders.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4417",
@@ -119276,7 +120204,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Emilia Morosan",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4417",
+        "researchFocus": "In support of research targeting discovery of new materials that enhance our understanding of magnetism, unconventional superconductivity, and the interplay between these phenomena.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4412",
@@ -119352,7 +120288,15 @@
       "recipientCity": "Princeton",
       "recipientState": "New Jersey",
       "sourceSHA256": "72f6601d94270ef757499602c6c6dce332923bfb6c9631ee013f56db76f67766",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Robert Cava",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4412",
+        "researchFocus": "In support of research targeting discovery of novel superconductors and development of novel methods for synthesis of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4413",
@@ -119414,7 +120358,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Sang-Wook Cheong",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4413",
+        "researchFocus": "In support of research targeting discovery of new materials exhibiting mesoscopic topological charge, spin, and/or lattice structure.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4418",
@@ -119476,7 +120428,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Seongshik Oh",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4418",
+        "researchFocus": "In support of research targeting discovery of new materials exhibiting emergent phenomena such as unconventional superconductivity and anomalous quantum hall effect.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4420",
@@ -119536,7 +120496,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Loren Pfeiffer; Mansour Shayegan",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4420",
+        "researchFocus": "In support of research targeting synthesis and characterization of new materials exhibiting novel electronic and/or magnetic properties.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4416",
@@ -119597,7 +120565,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "David Mandrus",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4416",
+        "researchFocus": "In support of research aimed at design and discovery of new layered chalcogenides with active spin degrees of freedom and novel chiral ferromagnets.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4415",
@@ -119657,7 +120633,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Harold Hwang",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4415",
+        "researchFocus": "In support of research targeting the synthesis and discovery of new emergent phenomena arising at the interface between quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4419",
@@ -119721,7 +120705,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Johnpierre Paglione",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4419",
+        "researchFocus": "In support of research aimed at discovering novel quantum materials through a combination of exploratory synthesis, high-throughput semi-automated synthesis, and data mining.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4410",
@@ -119785,7 +120777,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Ivan Bozovic",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4410",
+        "researchFocus": "In support of research aimed at deciphering the mechanism of high-temperature superconductivity and discovering new superconductors through synthesis of novel heterostructures using atomic-layer-by-layer molecular beam epitaxy.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4374",
@@ -119849,7 +120849,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "James Analytis",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF4374",
+        "researchFocus": "In support of the materials synthesis and characterization laboratory of Dr. James Analytis, which will target the discovery, development and advanced characterization of quantum materials.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4302",
@@ -119919,7 +120927,15 @@
       "recipientCity": "Stanford",
       "recipientState": "California",
       "sourceSHA256": "b0aca929a1e53cf61098feaa6641bd3f02f5a756a3fb16ad74a6976eea5ff32e",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Steven Kivelson is named in the evaluation for this center. The source does not designate the PI.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of the Moore Postdoctoral and Visiting Scholars in Theory of Quantum Materials program at Stanford University.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4305",
@@ -119989,7 +121005,15 @@
       "recipientCity": "Urbana",
       "recipientState": "Illinois",
       "sourceSHA256": "a914456d51f9734ae4f3fee2f065ee3c6a96e801360986c469ff849270c5e7f6",
-      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding."
+      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Eduardo Fradkin; Taylor Hughes; Shinsei Ryu is named in the evaluation for this center. The source does not designate the PI.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at the University of Illinois.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4303",
@@ -120059,7 +121083,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "afb65cc63c1899c981ae3eb4613890b78661332ccf5074fbfe9940a482aeaba6",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Liang Fu; Leonid Levitov; Todadri Senthil is named in the evaluation for this center. The source does not designate the PI.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of the Moore Postdoctoral and Visiting Scholars in Theory of Quantum Materials program.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4306",
@@ -120129,7 +121161,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "06d366cc4b959aa34fa5fa5571b59eb1dd218f400f4580214c2bbf6784ee0bb7",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Unverified",
+        "role": "Related person identified",
+        "personnelNote": "Eugene Demler; Subir Sachdev is named in the evaluation for this center. The source does not designate the PI.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at Harvard University.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4307",
@@ -120199,7 +121239,15 @@
       "recipientCity": "Berkeley",
       "recipientState": "California",
       "sourceSHA256": "e27e5ce34c6cf04e92ba29e58eafb6deb9c8201e56c778c25e8d9f3ecf172877",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Joel E. Moore",
+        "role": "Confirmed PI",
+        "personnelNote": "The department identifies Joel E. Moore as the founding PI for the initial five-year phase.",
+        "personnelUrl": "https://physics.berkeley.edu/sites/default/files/mag_2020_final-compressed_more.pdf#page=8",
+        "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at University of California, Berkeley.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf4304",
@@ -120269,7 +121317,15 @@
       "recipientCity": "Santa Barbara area",
       "recipientState": "California",
       "sourceSHA256": "61935082411d62b1fe572f101f18d8450de3db7ba502a69999802d12655eacb5",
-      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding."
+      "mappingNote": "Research institute is explicitly named in the recipient; use as an institutional affiliation, without double-counting its university funding.",
+      "epiqsEvidence": {
+        "personnel": "Leon Balents",
+        "role": "Confirmed PI",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://news.ucsb.edu/2014/014038/funding-boosts-quantum-materials-theory-research",
+        "researchFocus": "In support of the Moore Postdoctoral Scholars in Theory of Quantum Materials program at University of California, Santa Barbara.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf3850",
@@ -120329,7 +121385,15 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Darrell Schlom; Kyle Shen; J. C. Séamus Davis",
+        "role": "Researcher(s) named in evaluation",
+        "personnelNote": "See the linked source for the role.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of the construction of a first-of-a-kind hybrid system for synthesis and investigation of novel oxide-based quantum materials, using the techniques of molecular beam epitaxy (MBE), angle-resolved photoelectron spectroscopy (ARPES), and spectroscopic imaging scanning tunneling spectroscopy (SI-STM).",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf3848",
@@ -120405,7 +121469,15 @@
       "recipientCity": "Cambridge",
       "recipientState": "Massachusetts",
       "sourceSHA256": "37c9905f8d7c999c1c57c8c01205e9e25d51e0dd1f45c91373d8614ad2a15834",
-      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them."
+      "mappingNote": "Recipient unit is affiliation evidence, not a separate center or a count of laboratories. Named investigator groups should be extracted per grant only where the title/purpose or an official institution page identifies them.",
+      "epiqsEvidence": {
+        "personnel": "Joseph Checkelsky",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF3848",
+        "researchFocus": "In support of the material synthesis laboratory of Dr. Joe Checkelsky which will target the synthesis, discovery, development, and control of emergent electronic materials in both single-crystal and thin-film forms.",
+        "priority": false
+      }
     },
     {
       "recordId": "moore-gbmf3795",
@@ -120464,7 +121536,739 @@
           "checkedDate": "2026-11-04",
           "note": "Primary grant header: title, recipient, award month, amount and term; purpose paragraph supports the summary."
         }
-      ]
+      ],
+      "epiqsEvidence": {
+        "personnel": "Markus Greiner",
+        "role": "Researcher(s) named in evaluation",
+        "personnelNote": "The expert evaluation connects the entanglement measurement project to the Greiner group.",
+        "personnelUrl": "https://www.moore.org/docs/default-source/default-document-library/epiqs-expert-panel-report.pdf#page=19",
+        "researchFocus": "In support of the first experimental measurements of quantum entanglement in many-body systems, using manipulation of ultracold atoms in optical lattices.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14261",
+      "awardId": "GBMF14261",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Community, training & coordination",
+      "classificationBasis": "purpose-inferred",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Developing a Decadal Report in Quantum Materials—Phase One",
+      "shortTitle": "Developing a Decadal Report in Quantum Materials—Phase One",
+      "projectKey": "moore-gbmf14261",
+      "amountUSD": 650000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 18 months listed term",
+      "termMonths": 18,
+      "recipientHostId": null,
+      "recipientInstitution": "National Academy of Sciences",
+      "recipientOrganization": "National Academy of Sciences",
+      "recipientUnit": null,
+      "recipientCountry": "United States",
+      "recipientCity": null,
+      "recipientState": null,
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "research-on-research",
+      "scopeNote": "To lay the groundwork for a decadal report focused on the field of quantum materials.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14261",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Award to a national report project. No university or laboratory recipient is specified.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14261",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14261",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "epiqsEvidence": {
+        "personnel": "Not identified",
+        "role": "Institution named",
+        "personnelNote": "A named PI could not be verified for this award.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14261",
+        "researchFocus": "To lay the groundwork for a decadal report focused on the field of quantum materials.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14617",
+      "awardId": "GBMF14617",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Harold Hwang Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Harold Hwang Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-epiqs-investigator-harold-hwang",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "stanford",
+      "recipientInstitution": "Stanford University, Department of Applied Physics",
+      "recipientOrganization": "Stanford University",
+      "recipientUnit": "Department of Applied Physics",
+      "recipientCountry": "United States",
+      "recipientCity": "Stanford",
+      "recipientState": "California",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "stanford"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of exploratory synthesis of tunable oxide heterostructures and studies of emergent phenomena in triangular lattices.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14617",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14617",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14617",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Harold Hwang",
+      "epiqsEvidence": {
+        "personnel": "Harold Hwang",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14617",
+        "researchFocus": "In support of exploratory synthesis of tunable oxide heterostructures and studies of emergent phenomena in triangular lattices.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14614",
+      "awardId": "GBMF14614",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Cong Su Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Cong Su Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-gbmf14614",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "yale",
+      "recipientInstitution": "Yale University, Department of Materials Science",
+      "recipientOrganization": "Yale University",
+      "recipientUnit": "Department of Materials Science",
+      "recipientCountry": "United States",
+      "recipientCity": "New Haven",
+      "recipientState": "Connecticut",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "yale"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "To support scientific research to establish photoexcitation as a fundamental synthesis control knob to create macroscopic, ultra-pure two-dimensional quantum materials and custom Hamiltonians.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14614",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14614",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14614",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Cong Su",
+      "epiqsEvidence": {
+        "personnel": "Cong Su",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14614",
+        "researchFocus": "To support scientific research to establish photoexcitation as a fundamental synthesis control knob to create macroscopic, ultra-pure two-dimensional quantum materials and custom Hamiltonians.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14615",
+      "awardId": "GBMF14615",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Darrell Schlom Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Darrell Schlom Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-epiqs-investigator-darrell-schlom",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "cornell",
+      "recipientInstitution": "Cornell University, Department of Materials Science and Engineering",
+      "recipientOrganization": "Cornell University",
+      "recipientUnit": "Department of Materials Science and Engineering",
+      "recipientCountry": "United States",
+      "recipientCity": "Ithaca",
+      "recipientState": "New York",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "cornell"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs",
+        "epiqs-recipient-cornell"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of exploratory synthesis of novel thin-film materials for high-temperature superconductivity.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14615",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14615",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14615",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Darrell Schlom",
+      "epiqsEvidence": {
+        "personnel": "Darrell Schlom",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14615",
+        "researchFocus": "In support of exploratory synthesis of novel thin-film materials for high-temperature superconductivity.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14616",
+      "awardId": "GBMF14616",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Fang Liu Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Fang Liu Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-gbmf14616",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "stanford",
+      "recipientInstitution": "Stanford University, Department of Chemistry",
+      "recipientOrganization": "Stanford University",
+      "recipientUnit": "Department of Chemistry",
+      "recipientCountry": "United States",
+      "recipientCity": "Stanford",
+      "recipientState": "California",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "stanford"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of scientific research to create and control low-dimensional quantum materials through chemical synthesis and structural design.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14616",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14616",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14616",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Fang Liu",
+      "epiqsEvidence": {
+        "personnel": "Fang Liu",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14616",
+        "researchFocus": "In support of scientific research to create and control low-dimensional quantum materials through chemical synthesis and structural design.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14618",
+      "awardId": "GBMF14618",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Joseph Checkelsky Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Joseph Checkelsky Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-epiqs-joseph-checkelsky",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "mit",
+      "recipientInstitution": "Massachusetts Institute of Technology, Department of Physics",
+      "recipientOrganization": "Massachusetts Institute of Technology",
+      "recipientUnit": "Department of Physics",
+      "recipientCountry": "United States",
+      "recipientCity": "Cambridge",
+      "recipientState": "Massachusetts",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "mit"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of the synthesis of new incommensurate crystal architectures to realize emergent behavior through lattice and superlattice design.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14618",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14618",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14618",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Joseph Checkelsky",
+      "epiqsEvidence": {
+        "personnel": "Joseph Checkelsky",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14618",
+        "researchFocus": "In support of the synthesis of new incommensurate crystal architectures to realize emergent behavior through lattice and superlattice design.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14619",
+      "awardId": "GBMF14619",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Julia Mundy Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Julia Mundy Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-gbmf14619",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "harvard",
+      "recipientInstitution": "Harvard University, Department of Physics",
+      "recipientOrganization": "Harvard University",
+      "recipientUnit": "Department of Physics",
+      "recipientCountry": "United States",
+      "recipientCity": "Cambridge",
+      "recipientState": "Massachusetts",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "harvard"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of exploratory synthesis of novel complex oxide quantum materials and studies of emergent phenomena in heterostructures made with oxides and metal-organic frameworks.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14619",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14619",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14619",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Julia Mundy",
+      "epiqsEvidence": {
+        "personnel": "Julia Mundy",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14619",
+        "researchFocus": "In support of exploratory synthesis of novel complex oxide quantum materials and studies of emergent phenomena in heterostructures made with oxides and metal-organic frameworks.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14620",
+      "awardId": "GBMF14620",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Leslie Schoop Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Leslie Schoop Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-epiqs-leslie-schoop",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "princeton",
+      "recipientInstitution": "Princeton University, Department of Chemistry",
+      "recipientOrganization": "Princeton University",
+      "recipientUnit": "Department of Chemistry",
+      "recipientCountry": "United States",
+      "recipientCity": "Princeton",
+      "recipientState": "New Jersey",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "princeton"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of a novel, kinetically controlled synthesis paradigm for quantum materials, in which gentle low-temperature chemistry provides access to metastable, symmetry-broken, and hybrid quantum materials that conventional high-temperature synthesis cannot reach.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14620",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14620",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14620",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Leslie Schoop",
+      "epiqsEvidence": {
+        "personnel": "Leslie Schoop",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14620",
+        "researchFocus": "In support of a novel, kinetically controlled synthesis paradigm for quantum materials, in which gentle low-temperature chemistry provides access to metastable, symmetry-broken, and hybrid quantum materials that conventional high-temperature synthesis cannot reach.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14621",
+      "awardId": "GBMF14621",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis fellows",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Michael Ziebel, Moore Fellow in Materials Synthesis",
+      "shortTitle": "Michael Ziebel, Moore Fellow in Materials Synthesis",
+      "projectKey": "moore-gbmf14621",
+      "amountUSD": 1300000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "stanford",
+      "recipientInstitution": "Stanford University, Department of Chemistry",
+      "recipientOrganization": "Stanford University",
+      "recipientUnit": "Department of Chemistry",
+      "recipientCountry": "United States",
+      "recipientCity": "Stanford",
+      "recipientState": "California",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "stanford"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of the synthesis of low-dimensional rare-earth intermetallics, two-dimensional frustrated magnetic insulators, and hybrid metal–molecule materials as platforms for exploring correlated electron physics.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14621",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14621",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14621",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Michael Ziebel",
+      "epiqsEvidence": {
+        "personnel": "Michael Ziebel",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14621",
+        "researchFocus": "In support of the synthesis of low-dimensional rare-earth intermetallics, two-dimensional frustrated magnetic insulators, and hybrid metal–molecule materials as platforms for exploring correlated electron physics.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14622",
+      "awardId": "GBMF14622",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Stephen Wilson Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Stephen Wilson Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-gbmf14622",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "ucsb",
+      "recipientInstitution": "University of California, Santa Barbara, Materials Department",
+      "recipientOrganization": "University of California, Santa Barbara",
+      "recipientUnit": "Materials Department",
+      "recipientCountry": "United States",
+      "recipientCity": "Santa Barbara area",
+      "recipientState": "California",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "ucsb"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of scientific research to synthesize novel intermetallic compounds and quantum nitrides that exhibit new types of unconventional electronic states.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14622",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14622",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14622",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Stephen Wilson",
+      "epiqsEvidence": {
+        "personnel": "Stephen Wilson",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14622",
+        "researchFocus": "In support of scientific research to synthesize novel intermetallic compounds and quantum nitrides that exhibit new types of unconventional electronic states.",
+        "priority": false
+      }
+    },
+    {
+      "recordId": "moore-gbmf14623",
+      "awardId": "GBMF14623",
+      "identifierMeaning": "Official Moore Foundation grant identifier.",
+      "agency": "Moore Foundation",
+      "funderName": "Gordon and Betty Moore Foundation",
+      "funderType": "private-foundation",
+      "mapAgency": "Moore Foundation",
+      "programName": "Emergent Phenomena in Quantum Systems (EPiQS)",
+      "program": "EPiQS",
+      "portfolio": "Materials synthesis investigators",
+      "classificationBasis": "title-explicit",
+      "classificationNote": "Editorial grouping based on the official title and purpose.",
+      "awardTitle": "Xavier Roy Quantum Materials Synthesis Investigator Award",
+      "shortTitle": "Xavier Roy Quantum Materials Synthesis Investigator Award",
+      "projectKey": "moore-gbmf14623",
+      "amountUSD": 1800000,
+      "currency": "USD",
+      "amountType": "foundation-grant",
+      "amountMeaning": "Published Moore Foundation grant amount to the named recipient.",
+      "announcementYear": 2026,
+      "awardDate": "2026-10",
+      "datePrecision": "month",
+      "dateLabel": "Oct 2026",
+      "startDate": null,
+      "endDate": null,
+      "periodLabel": "Awarded Oct 2026 · 72 months listed term",
+      "termMonths": 72,
+      "recipientHostId": "columbia",
+      "recipientInstitution": "Columbia University, Department of Chemistry",
+      "recipientOrganization": "Columbia University",
+      "recipientUnit": "Department of Chemistry",
+      "recipientCountry": "United States",
+      "recipientCity": "New York",
+      "recipientState": "New York",
+      "leadHostId": null,
+      "partnerHostIds": [],
+      "hostIds": [
+        "columbia"
+      ],
+      "relatedEntryIds": [
+        "moore-epiqs"
+      ],
+      "scopeType": "quantum-materials",
+      "scopeNote": "In support of an exploratory synthesis program aimed at harnessing quantum fluctuations as a design variable for realizing emergent phases of matter.",
+      "officialUrl": "https://www.moore.org/grant-detail?grantId=GBMF14623",
+      "retrievalDate": "2026-12-02",
+      "mappingNote": "Assigned to the institution named on the grant record.",
+      "attribution": "Award assigned once to the named recipient.",
+      "sources": [
+        {
+          "title": "Moore Foundation official grant GBMF14623",
+          "url": "https://www.moore.org/grant-detail?grantId=GBMF14623",
+          "checkedDate": "2026-12-02"
+        }
+      ],
+      "principalInvestigator": "Xavier Roy",
+      "epiqsEvidence": {
+        "personnel": "Xavier Roy",
+        "role": "Named awardee",
+        "personnelNote": "The award title names this researcher.",
+        "personnelUrl": "https://www.moore.org/grant-detail?grantId=GBMF14623",
+        "researchFocus": "In support of an exploratory synthesis program aimed at harnessing quantum fluctuations as a design variable for realizing emergent phases of matter.",
+        "priority": false
+      }
     }
   ],
   "nsfRetrievalDate": "2026-11-04",
@@ -120554,13 +122358,13 @@
     }
   ],
   "epiqsCoverage": {
-    "checkedDate": "2026-11-04",
+    "checkedDate": "2026-12-02",
     "sourceUrl": "https://www.moore.org/grants?filterProgram=01ddf360-a10f-68a5-8452-ff00002785c8&showAll=true",
-    "listingSHA256": "776f64e5224a5e6410dbbf04dbbe29f3f18fc1c0a7afb92e84d92e4c2dba7177",
-    "officialListingCount": 135,
-    "detailRecordsChecked": 135,
-    "previousSelectedCount": 42,
-    "newRecordsAdded": 93,
+    "listingSHA256": "494e082c29a760386eef280566ed307cdb1796dcc35ebb5f83f6b96b5f6cae90",
+    "officialListingCount": 146,
+    "detailRecordsChecked": 146,
+    "previousSelectedCount": 135,
+    "newRecordsAdded": 11,
     "grantIds": [
       "GBMF10104",
       "GBMF10215",
@@ -120586,6 +122390,17 @@
       "GBMF14097",
       "GBMF14251",
       "GBMF14260",
+      "GBMF14261",
+      "GBMF14614",
+      "GBMF14615",
+      "GBMF14616",
+      "GBMF14617",
+      "GBMF14618",
+      "GBMF14619",
+      "GBMF14620",
+      "GBMF14621",
+      "GBMF14622",
+      "GBMF14623",
       "GBMF3795",
       "GBMF3848",
       "GBMF3850",
@@ -120700,7 +122515,7 @@
     ],
     "missingGrantIds": [],
     "duplicateGrantIds": [],
-    "amountUSD": 196892206,
+    "amountUSD": 215042206,
     "amountMeaning": "Sum of published grant amounts in the EPiQS-filtered listing, including one shared-initiative grant; not EPiQS-only cash spending.",
     "mixedScopeCount": 1,
     "mixedScopeGrantIds": [
@@ -120761,8 +122576,8 @@
         "amountUSD": 5916500
       },
       "2026": {
-        "count": 14,
-        "amountUSD": 12518288
+        "count": 25,
+        "amountUSD": 30668288
       }
     },
     "byType": {
@@ -120771,20 +122586,20 @@
         "amountUSD": 3661871
       },
       "Community, training & coordination": {
-        "count": 11,
-        "amountUSD": 6300271
+        "count": 12,
+        "amountUSD": 6950271
       },
       "Experimental investigators": {
         "count": 41,
         "amountUSD": 72003237
       },
       "Materials synthesis fellows": {
-        "count": 8,
-        "amountUSD": 10654455
+        "count": 9,
+        "amountUSD": 11954455
       },
       "Materials synthesis investigators": {
-        "count": 25,
-        "amountUSD": 45851681
+        "count": 34,
+        "amountUSD": 62051681
       },
       "Research on research & evaluation": {
         "count": 1,
@@ -120800,10 +122615,10 @@
       }
     },
     "mappedHostCount": 30,
-    "unmappedGrantCount": 8,
-    "unmappedRecipientCount": 6,
+    "unmappedGrantCount": 9,
+    "unmappedRecipientCount": 7,
     "classificationMethod": "Eight editorial grant types read from official titles and purposes. Exact official titles are retained. Types organize the portfolio; they are not asserted to be Moore's formal taxonomy.",
-    "completenessBoundary": "All 135 unique grants visible in the official EPiQS initiative-filtered public listing checked 4 November 2026. Excludes unpublished awards and other initiatives, including Experimental Physics Investigators. The public listing may change after this date.",
+    "completenessBoundary": "All 146 unique grants in the public Moore EPiQS listing reviewed on 2 December 2026. Unpublished awards and other initiatives fall outside this snapshot.",
     "unmappedRecipients": [
       {
         "name": "American Chemical Society",
@@ -120848,8 +122663,17 @@
           "GBMF5306"
         ],
         "reason": "Physics Department named in recipient. Retain in directory/table; no US map point."
+      },
+      {
+        "name": "National Academy of Sciences",
+        "grantIds": [
+          "GBMF14261"
+        ],
+        "reason": "Award to a national report project. No university or laboratory recipient is specified."
       }
-    ]
+    ],
+    "listingDigestBasis": "Archived JSON response from Moore’s EPiQS grant listing API.",
+    "listingApiUrl": "https://www.moore.org/api/Grant/Get?skip=0&take=500&categoryId=01ddf360-a10f-68a5-8452-ff00002785c8"
   },
   "federalCoverage": {
     "NSF": {
